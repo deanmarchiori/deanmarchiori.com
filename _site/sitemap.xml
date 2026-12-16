@@ -1,127 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://www.deanmarchiori.com/index.html</loc>
-    <lastmod>2026-05-17T10:12:22.267Z</lastmod>
+    <loc>https://www.deanmarchiori.com/research.html</loc>
+    <lastmod>2026-12-16T22:31:38.512Z</lastmod>
   </url>
   <url>
-    <loc>https://www.deanmarchiori.com/consulting/2024-01-01-service-3/index.html</loc>
-    <lastmod>2025-02-16T21:47:07.201Z</lastmod>
+    <loc>https://www.deanmarchiori.com/consulting/2024-01-01-service-1/index.html</loc>
+    <lastmod>2025-02-16T21:46:45.287Z</lastmod>
   </url>
   <url>
-    <loc>https://www.deanmarchiori.com/consulting/2024-10-11-eco/index.html</loc>
-    <lastmod>2025-03-12T05:33:57.725Z</lastmod>
+    <loc>https://www.deanmarchiori.com/consulting/2025-02-17-service-apto/index.html</loc>
+    <lastmod>2025-02-16T21:52:45.168Z</lastmod>
   </url>
   <url>
-    <loc>https://www.deanmarchiori.com/consulting/2024-01-01-service-4/index.html</loc>
-    <lastmod>2025-02-16T21:47:20.179Z</lastmod>
+    <loc>https://www.deanmarchiori.com/consulting/index.html</loc>
+    <lastmod>2026-04-02T00:00:09.044Z</lastmod>
   </url>
   <url>
-    <loc>https://www.deanmarchiori.com/consulting/2024-01-01-service-2/index.html</loc>
-    <lastmod>2025-02-16T21:46:58.188Z</lastmod>
+    <loc>https://www.deanmarchiori.com/consulting/2024-01-01-service-5/index.html</loc>
+    <lastmod>2025-02-16T21:47:35.807Z</lastmod>
   </url>
   <url>
-    <loc>https://www.deanmarchiori.com/posts/2023-06-26-failure/index.html</loc>
-    <lastmod>2024-09-03T06:21:35.942Z</lastmod>
+    <loc>https://www.deanmarchiori.com/posts/2024-10-04-innerloop/index.html</loc>
+    <lastmod>2025-03-12T05:33:57.726Z</lastmod>
   </url>
   <url>
-    <loc>https://www.deanmarchiori.com/posts/2025-05-21-find-the-shooter/index.html</loc>
-    <lastmod>2026-04-02T00:00:09.063Z</lastmod>
+    <loc>https://www.deanmarchiori.com/posts/2025-03-05-star-ratings/index.html</loc>
+    <lastmod>2026-04-02T00:00:09.045Z</lastmod>
   </url>
   <url>
-    <loc>https://www.deanmarchiori.com/posts/2025-06-18-yolo/index.html</loc>
-    <lastmod>2026-04-02T00:00:09.185Z</lastmod>
+    <loc>https://www.deanmarchiori.com/posts/2021-01-17-mapping-nsw-current-incidents-in-r/index.html</loc>
+    <lastmod>2024-09-04T05:41:21.783Z</lastmod>
   </url>
   <url>
-    <loc>https://www.deanmarchiori.com/posts/2023-07-12-three-questions/index.html</loc>
-    <lastmod>2024-09-03T06:21:35.942Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.deanmarchiori.com/posts/2023-09-11-enterprise-ml/index.html</loc>
-    <lastmod>2024-09-03T06:21:35.943Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.deanmarchiori.com/posts/2023-02-06-prediction-intervals-for-linear-mixed-effects-models/index.html</loc>
+    <loc>https://www.deanmarchiori.com/posts/2023-02-20-when-should-you-be-using-the-hypergeometric-distribution-in-practice/index.html</loc>
     <lastmod>2024-09-04T05:41:21.785Z</lastmod>
   </url>
   <url>
-    <loc>https://www.deanmarchiori.com/posts/2024-10-11-eco/index.html</loc>
+    <loc>https://www.deanmarchiori.com/posts/2025-01-08-time-series/index.html</loc>
     <lastmod>2025-03-12T05:33:57.726Z</lastmod>
   </url>
   <url>
-    <loc>https://www.deanmarchiori.com/posts/2023-09-17-geolocating/index.html</loc>
-    <lastmod>2024-09-04T05:41:21.823Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.deanmarchiori.com/posts/2024-10-24-oceaniar/index.html</loc>
-    <lastmod>2025-03-12T05:33:57.726Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.deanmarchiori.com/posts/index.html</loc>
-    <lastmod>2025-05-22T22:53:21.539Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.deanmarchiori.com/posts/2023-05-18-RNG-Testing/index.html</loc>
-    <lastmod>2025-03-12T05:33:57.726Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.deanmarchiori.com/posts/2025-02-06-how-ai-works/index.html</loc>
-    <lastmod>2025-03-12T05:33:57.726Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.deanmarchiori.com/posts/2024-06-21-llm-bs/index.html</loc>
-    <lastmod>2025-03-12T05:33:57.726Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.deanmarchiori.com/posts/2024-01-04-randomshares/index.html</loc>
-    <lastmod>2025-03-12T05:33:57.726Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.deanmarchiori.com/posts/2023-03-17-deploy-your-own-rstudio-server-in-the-cloud/index.html</loc>
-    <lastmod>2024-09-04T05:41:21.788Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.deanmarchiori.com/posts/2022-09-28-solving-the-optimal-stopping-problem-in-r/index.html</loc>
-    <lastmod>2024-09-04T05:41:21.784Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.deanmarchiori.com/posts/2022-01-17-running-shiny-in-a-docker-container/index.html</loc>
-    <lastmod>2025-03-12T05:33:57.726Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.deanmarchiori.com/posts/2024-11-18-dealing-with-it/index.html</loc>
-    <lastmod>2025-03-12T05:33:57.726Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.deanmarchiori.com/posts/2023-03-13-choosing-the-right-binomial-confidence-interval/index.html</loc>
-    <lastmod>2024-09-04T05:41:21.785Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.deanmarchiori.com/posts/2024-12-02-r-docker/index.html</loc>
-    <lastmod>2025-03-12T05:33:57.726Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.deanmarchiori.com/posts/2025-05-15-trust-in-ai/index.html</loc>
-    <lastmod>2026-04-02T00:00:09.050Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.deanmarchiori.com/posts/2023-03-17-building-your-own-r-data-science-lab/index.html</loc>
-    <lastmod>2024-09-04T05:41:21.786Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.deanmarchiori.com/posts/2024-09-26-crispdm/index.html</loc>
-    <lastmod>2024-09-27T00:21:42.185Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.deanmarchiori.com/posts/2025-01-24-survival/index.html</loc>
-    <lastmod>2025-03-12T05:33:57.726Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.deanmarchiori.com/posts/2024-10-08-whichworkflow/index.html</loc>
-    <lastmod>2025-03-12T05:33:57.726Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.deanmarchiori.com/posts/2023-05-29-forecasting/index.html</loc>
+    <loc>https://www.deanmarchiori.com/posts/2023-06-02-man-vs-ml-20230619T002502Z-001/2023-06-02-man-vs-ml/index.html</loc>
     <lastmod>2025-03-12T05:33:57.726Z</lastmod>
   </url>
   <url>
@@ -129,43 +49,131 @@
     <lastmod>2024-09-04T05:41:21.784Z</lastmod>
   </url>
   <url>
-    <loc>https://www.deanmarchiori.com/posts/2023-06-02-man-vs-ml-20230619T002502Z-001/2023-06-02-man-vs-ml/index.html</loc>
+    <loc>https://www.deanmarchiori.com/posts/2023-05-29-forecasting/index.html</loc>
     <lastmod>2025-03-12T05:33:57.726Z</lastmod>
   </url>
   <url>
-    <loc>https://www.deanmarchiori.com/posts/2025-01-08-time-series/index.html</loc>
+    <loc>https://www.deanmarchiori.com/posts/2024-10-08-whichworkflow/index.html</loc>
     <lastmod>2025-03-12T05:33:57.726Z</lastmod>
   </url>
   <url>
-    <loc>https://www.deanmarchiori.com/posts/2023-02-20-when-should-you-be-using-the-hypergeometric-distribution-in-practice/index.html</loc>
+    <loc>https://www.deanmarchiori.com/posts/2025-01-24-survival/index.html</loc>
+    <lastmod>2025-03-12T05:33:57.726Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.deanmarchiori.com/posts/2024-09-26-crispdm/index.html</loc>
+    <lastmod>2024-09-27T00:21:42.185Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.deanmarchiori.com/posts/2023-03-17-building-your-own-r-data-science-lab/index.html</loc>
+    <lastmod>2024-09-04T05:41:21.786Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.deanmarchiori.com/posts/2025-05-15-trust-in-ai/index.html</loc>
+    <lastmod>2026-04-02T00:00:09.050Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.deanmarchiori.com/posts/2024-12-02-r-docker/index.html</loc>
+    <lastmod>2025-03-12T05:33:57.726Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.deanmarchiori.com/posts/2023-03-13-choosing-the-right-binomial-confidence-interval/index.html</loc>
     <lastmod>2024-09-04T05:41:21.785Z</lastmod>
   </url>
   <url>
-    <loc>https://www.deanmarchiori.com/posts/2021-01-17-mapping-nsw-current-incidents-in-r/index.html</loc>
-    <lastmod>2024-09-04T05:41:21.783Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.deanmarchiori.com/posts/2025-03-05-star-ratings/index.html</loc>
-    <lastmod>2026-04-02T00:00:09.045Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.deanmarchiori.com/posts/2024-10-04-innerloop/index.html</loc>
+    <loc>https://www.deanmarchiori.com/posts/2024-11-18-dealing-with-it/index.html</loc>
     <lastmod>2025-03-12T05:33:57.726Z</lastmod>
   </url>
   <url>
-    <loc>https://www.deanmarchiori.com/consulting/2024-01-01-service-5/index.html</loc>
-    <lastmod>2025-02-16T21:47:35.807Z</lastmod>
+    <loc>https://www.deanmarchiori.com/posts/2022-01-17-running-shiny-in-a-docker-container/index.html</loc>
+    <lastmod>2025-03-12T05:33:57.726Z</lastmod>
   </url>
   <url>
-    <loc>https://www.deanmarchiori.com/consulting/index.html</loc>
-    <lastmod>2026-04-02T00:00:09.044Z</lastmod>
+    <loc>https://www.deanmarchiori.com/talks.html</loc>
+    <lastmod>2026-12-16T22:31:38.562Z</lastmod>
   </url>
   <url>
-    <loc>https://www.deanmarchiori.com/consulting/2025-02-17-service-apto/index.html</loc>
-    <lastmod>2025-02-16T21:52:45.168Z</lastmod>
+    <loc>https://www.deanmarchiori.com/posts/2022-09-28-solving-the-optimal-stopping-problem-in-r/index.html</loc>
+    <lastmod>2024-09-04T05:41:21.784Z</lastmod>
   </url>
   <url>
-    <loc>https://www.deanmarchiori.com/consulting/2024-01-01-service-1/index.html</loc>
-    <lastmod>2025-02-16T21:46:45.287Z</lastmod>
+    <loc>https://www.deanmarchiori.com/posts/2023-03-17-deploy-your-own-rstudio-server-in-the-cloud/index.html</loc>
+    <lastmod>2024-09-04T05:41:21.788Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.deanmarchiori.com/posts/2024-01-04-randomshares/index.html</loc>
+    <lastmod>2025-03-12T05:33:57.726Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.deanmarchiori.com/posts/2024-06-21-llm-bs/index.html</loc>
+    <lastmod>2025-03-12T05:33:57.726Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.deanmarchiori.com/posts/2025-02-06-how-ai-works/index.html</loc>
+    <lastmod>2025-03-12T05:33:57.726Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.deanmarchiori.com/posts/2023-05-18-RNG-Testing/index.html</loc>
+    <lastmod>2025-03-12T05:33:57.726Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.deanmarchiori.com/posts/index.html</loc>
+    <lastmod>2025-05-22T22:53:21.539Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.deanmarchiori.com/posts/2024-10-24-oceaniar/index.html</loc>
+    <lastmod>2025-03-12T05:33:57.726Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.deanmarchiori.com/posts/2023-09-17-geolocating/index.html</loc>
+    <lastmod>2024-09-04T05:41:21.823Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.deanmarchiori.com/posts/2024-10-11-eco/index.html</loc>
+    <lastmod>2025-03-12T05:33:57.726Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.deanmarchiori.com/posts/2023-02-06-prediction-intervals-for-linear-mixed-effects-models/index.html</loc>
+    <lastmod>2024-09-04T05:41:21.785Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.deanmarchiori.com/posts/2023-09-11-enterprise-ml/index.html</loc>
+    <lastmod>2024-09-03T06:21:35.943Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.deanmarchiori.com/posts/2023-07-12-three-questions/index.html</loc>
+    <lastmod>2024-09-03T06:21:35.942Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.deanmarchiori.com/posts/2025-06-18-yolo/index.html</loc>
+    <lastmod>2026-04-02T00:00:09.185Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.deanmarchiori.com/posts/2025-05-21-find-the-shooter/index.html</loc>
+    <lastmod>2026-04-02T00:00:09.063Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.deanmarchiori.com/posts/2023-06-26-failure/index.html</loc>
+    <lastmod>2024-09-03T06:21:35.942Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.deanmarchiori.com/consulting/2024-01-01-service-2/index.html</loc>
+    <lastmod>2025-02-16T21:46:58.188Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.deanmarchiori.com/consulting/2024-01-01-service-4/index.html</loc>
+    <lastmod>2025-02-16T21:47:20.179Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.deanmarchiori.com/consulting/2024-10-11-eco/index.html</loc>
+    <lastmod>2025-03-12T05:33:57.725Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.deanmarchiori.com/consulting/2024-01-01-service-3/index.html</loc>
+    <lastmod>2025-02-16T21:47:07.201Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.deanmarchiori.com/index.html</loc>
+    <lastmod>2026-12-16T22:33:06.072Z</lastmod>
   </url>
 </urlset>

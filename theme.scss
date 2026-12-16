@@ -1,0 +1,100 @@
+/*-- scss:defaults --*/
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap');
+
+$font-family-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+$headings-font-family: "Source Serif 4", Georgia, serif;
+$headings-font-weight: 600;
+
+$primary: #1f4e79;
+$body-color: #222831;
+$link-color: $primary;
+$link-decoration: none;
+
+$navbar-bg: #ffffff;
+$navbar-fg: #4a5560;
+$navbar-hl: $primary;
+$footer-bg: #ffffff;
+
+/*-- scss:rules --*/
+body {
+  line-height: 1.65;
+}
+
+h2 {
+  margin-top: 2.5rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid #e5e8eb;
+}
+
+h2 a {
+  color: inherit;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.navbar {
+  border-bottom: 1px solid #e5e8eb;
+}
+
+.navbar-title {
+  font-family: $headings-font-family;
+  font-weight: 600;
+}
+
+/* Home page: about block subtitle */
+.quarto-about-trestles .about-entity .about-subtitle,
+#title-block-header .subtitle {
+  color: #5b6670;
+}
+
+/* Publication and talk lists */
+.pub-list li,
+.talk-list li {
+  margin-bottom: 0.9rem;
+}
+
+.small-muted {
+  color: #6c757d;
+  font-size: 0.9rem;
+}
+
+/* Consulting page testimonials */
+.testimonial-box {
+  background-color: #f8f9fa;
+  border: 1px solid #e5e8eb;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 20px 0;
+}
+
+.testimonial-content {
+  display: flex;
+  align-items: center;
+}
+
+.client-photo img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  margin-right: 20px;
+  margin-top: -50px;
+  object-fit: cover;
+}
+
+.testimonial-text blockquote {
+  font-style: italic;
+  color: #555;
+  margin: 0;
+}
+
+.client-name {
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.shadow-image {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  border-radius: 8px;
+}

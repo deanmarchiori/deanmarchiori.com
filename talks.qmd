@@ -1,0 +1,59 @@
+---
+title: "Talks"
+description: "Invited talks, conference presentations and workshops."
+---
+
+## 2025
+
+::: {.talk-list}
+- **Contributed talk** · [Biometrics in the Bush Capital](https://biometricsociety.org.au/conference2025/), the biennial conference of the International Biometric Society (Australasian Region), ANU, Canberra. [[Slides](https://deanmarchiori.github.io/biometrics-2025-talk)]
+- **Co-organiser** · [OceaniaR Dev Day and Hackathon](https://statsocaus.github.io/oceaniar-hack-2025/), ANU, Canberra.
+- **Workshop** · *Introduction to Regression Analysis in R*, [WOMBAT 2025](https://wombat2025.numbat.space/), Monash Business Analytics Team. [[Resources](https://deanmarchiori.github.io/regression_course/)]
+:::
+
+## 2024
+
+::: {.talk-list}
+- **Invited workshop** · *Turning R code into production quality software*, [WOMBAT 2024](https://wombat2024.numbat.space/tutorial_AM3.html), Monash Business Analytics Team. [[Resources](https://datasciworkflows.netlify.app/)]
+- **Co-organiser** · [OceaniaR Hackathon](https://statsocaus.github.io/oceaniaR-hack/), Melbourne. [[Repo](https://github.com/StatSocAus/oceaniaR-hack)]
+:::
+
+## 2023
+
+::: {.talk-list}
+- **Workshop** · *Deploying your model code into production with Microsoft Azure*, [Statistical Society of Australia](https://statsoc.org.au/event-5490184). [[Resources](https://github.com/StatSocAus/tutorial_deploywithazure)]
+:::
+
+## 2022
+
+::: {.talk-list}
+- **Talk** · *BlueySearch: how to build and deploy a basic data science backed web app in R*, Siligong Data Tech Meetup, Wollongong. [[Slides](https://github.com/deanmarchiori/siligong-data-talk)]
+:::
+
+## 2021
+
+::: {.talk-list}
+- **Panel** · Statistical Society of Australia [Early Career and Student Statisticians Career Event](https://www.statsoc.org.au/event-4559340), Sydney.
+- **Interview** · [Keeping Up With Data](https://pod.link/1561894306) podcast.
+- **Lightning talk** · *How reproducible am I? A retrospective on a year of commercial data science projects in R*, [rstudio::global 2021](https://cloud.rstudio.com/resources/rstudioglobal-2021/). [[Video](https://youtu.be/4T8gz9AmNOA)]
+:::
+
+## 2019
+
+::: {.talk-list}
+- **Invited talk** · *Pearls and pitfalls of time series analysis using Google Analytics data*, [WOMBAT 2019](https://www.monash.edu/business/events/past-events/general/wombat2019), State Library Victoria. [[Slides](https://github.com/deanmarchiori/WOMBAT2019)]
+:::
+
+## 2018
+
+::: {.talk-list}
+- **Seminar** · *Unsupervised outlier detection systems for e-commerce*, SMART Seminar Series, University of Wollongong. [[Video](https://youtu.be/BMODMydyrR8)]
+:::
+
+## Recordings
+
+{{< video https://www.youtube.com/embed/4T8gz9AmNOA title="How reproducible am I? (rstudio::global 2021)" >}}
+
+{{< video https://www.youtube.com/embed/BMODMydyrR8 title="Unsupervised outlier detection systems for e-commerce (UOW SMART Seminar)" >}}
+
+{{< video https://www.youtube.com/embed/QC6yLHkG3u8?start=67 title="Featured interview" >}}
