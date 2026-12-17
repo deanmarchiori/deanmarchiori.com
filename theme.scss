@@ -169,19 +169,6 @@ a:hover {
   }
 }
 
-// Honours tiles: accent bar on the left
-.tile-grid.honours {
-  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
-}
-
-.tile-grid.honours .tile {
-  border-left: 3px solid $primary;
-
-  .tile-title {
-    font-size: 1.05rem;
-  }
-}
-
 // Video tiles: no padding around the embed
 .tile-grid.videos .tile {
   padding: 0;
@@ -197,20 +184,22 @@ a:hover {
 }
 
 // ---- Publication list -----------------------------------------------------
-.pub-list ul {
-  list-style: none;
-  padding-left: 0;
+.pub-list ol {
+  padding-left: 1.75rem;
 }
 
 .pub-list li {
-  padding: 0.9rem 0 0.9rem 1rem;
-  margin-bottom: 0.25rem;
-  border-left: 2px solid $tile-border;
-  transition: border-color 0.2s ease, background 0.2s ease;
+  margin-bottom: 1rem;
+  padding-left: 0.35rem;
 
-  &:hover {
-    border-left-color: $primary;
-    background: $accent-soft;
+  &::marker {
+    color: $muted;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tag {
+    margin-left: 0.25rem;
   }
 }
 

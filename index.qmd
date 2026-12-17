@@ -30,7 +30,8 @@ listing:
   type: grid
   max-items: 3
   grid-columns: 3
-  fields: [date, title, description]
+  fields: [image, date, title, description]
+  image-height: 160px
 ---
 
 :::{#hero}
@@ -45,34 +46,6 @@ He graduated in Mathematics with the **University Medal** from Charles Sturt Uni
 
 Dean is Lead Data Scientist for the South Eastern Sydney Local Health District (NSW Health), Co-Chair of the Section for Statistical Computing and Visualisation of the Statistical Society of Australia, and Director of [Wave Data Labs](https://www.wavedatalabs.com.au/). He holds the [Accredited Statistician (AStat)](https://statsoc.org.au/Professional-accreditation) qualification and was named one of the top 10 analytics professionals in Australia by the [Institute of Analytics Professionals of Australia](https://www.iapa.org.au/).  
 
-::: {.tile-grid .honours}
-
-::: {.tile}
-[Mathematics]{.tile-eyebrow}
-[University Medal]{.tile-title}
-[Charles Sturt University]{.tile-meta}
-:::
-
-::: {.tile}
-[Statistics]{.tile-eyebrow}
-[Julian Leslie Prize]{.tile-title}
-[Macquarie University]{.tile-meta}
-:::
-
-::: {.tile}
-[Accreditation]{.tile-eyebrow}
-[Accredited Statistician (AStat)]{.tile-title}
-[Statistical Society of Australia]{.tile-meta}
-:::
-
-::: {.tile}
-[Recognition]{.tile-eyebrow}
-[Top 10 Analytics Professionals]{.tile-title}
-[IAPA, Australia]{.tile-meta}
-:::
-
-:::
-
 ## Research interests
 
 ::: {.chips}
@@ -81,26 +54,10 @@ Dean is Lead Data Scientist for the South Eastern Sydney Local Health District (
 
 ## [Selected publications](research.qmd)
 
-::: {.tile-grid .wide}
-
-::: {.tile}
-[Journal of Open Source Software · 2024]{.tile-eyebrow}
-[weatherOz: An API client for Australian weather and climate data resources in R](https://doi.org/10.21105/joss.06717){.tile-title .stretched-link}
-[Pires, R. et al.]{.tile-meta}
-:::
-
-::: {.tile}
-[Fire · 2023]{.tile-eyebrow}
-[An empirical modelling and simulation framework for fire events initiated by vegetation and electricity network interactions](https://doi.org/10.3390/fire6020061){.tile-title .stretched-link}
-[Wilson, R., Wickramasuriya, R. & Marchiori, D.]{.tile-meta}
-:::
-
-::: {.tile}
-[medRxiv preprint · 2022]{.tile-eyebrow}
-[Meta-analysis of clinical phenotype and patient survival in SMPD4-related neurodevelopmental disorder](https://doi.org/10.1101/2022.10.08.22280875){.tile-title .stretched-link}
-[Marchiori, D.]{.tile-meta}
-:::
-
+::: {.pub-list}
+1. Pires, R., ... **Marchiori, D.**, ... & Sparks, A. H. (2024). weatherOz: An API client for Australian weather and climate data resources in R. *Journal of Open Source Software*, 9(98), 6717. [doi:10.21105/joss.06717](https://doi.org/10.21105/joss.06717) [Journal article]{.tag}
+1. Wilson, R., Wickramasuriya, R. & **Marchiori, D.** (2023). An empirical modelling and simulation framework for fire events initiated by vegetation and electricity network interactions. *Fire*, 6(2), 61. [doi:10.3390/fire6020061](https://doi.org/10.3390/fire6020061) [Journal article]{.tag}
+1. **Marchiori, D.** (2022). Meta-analysis of clinical phenotype and patient survival in neurodevelopmental disorder with microcephaly, arthrogryposis, and structural brain anomalies due to bi-allelic loss of function variants in SMPD4. *medRxiv*. [doi:10.1101/2022.10.08.22280875](https://doi.org/10.1101/2022.10.08.22280875) [Preprint]{.tag}
 :::
 
 [All publications and research software →](research.qmd)

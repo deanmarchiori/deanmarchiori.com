@@ -8,9 +8,12 @@ A verified record of my publications is maintained on [ORCID](https://orcid.org/
 ## Publications
 
 ::: {.pub-list}
-- Pires, R. et al. (2024). **weatherOz: An API client for Australian weather and climate data resources in R.** *Journal of Open Source Software*, 9(98), 6717. [doi:10.21105/joss.06717](https://doi.org/10.21105/joss.06717)
-- Wilson, R., Wickramasuriya, R. & Marchiori, D. (2023). **An empirical modelling and simulation framework for fire events initiated by vegetation and electricity network interactions.** *Fire*, 6(2), 61. [doi:10.3390/fire6020061](https://doi.org/10.3390/fire6020061)
-- Marchiori, D. (2022). **Meta-analysis of clinical phenotype and patient survival in neurodevelopmental disorder with microcephaly, arthrogryposis, and structural brain anomalies due to bi-allelic loss of function variants in SMPD4.** *medRxiv*. [doi:10.1101/2022.10.08.22280875](https://doi.org/10.1101/2022.10.08.22280875) [Preprint]{.tag}
+1. Pires, R., Hepworth, A., O'Leary, R., Carroll, J., Goldie, J., **Marchiori, D.**, Melloy, P., Padgham, M., Parsonage, H. & Sparks, A. H. (2024). weatherOz: An API client for Australian weather and climate data resources in R. *Journal of Open Source Software*, 9(98), 6717. [doi:10.21105/joss.06717](https://doi.org/10.21105/joss.06717) [Journal article]{.tag}
+1. Pires, R., Hepworth, A., O'Leary, R., Carroll, J., Goldie, J., **Marchiori, D.**, Melloy, P., Padgham, M., Parsonage, H. & Sparks, A. H. (2024). weatherOz: An API client for Australian weather and climate data resources. *CRAN*. [doi:10.32614/CRAN.package.weatherOz](https://doi.org/10.32614/CRAN.package.weatherOz) [Software]{.tag}
+1. Wilson, R., Wickramasuriya, R. & **Marchiori, D.** (2023). An empirical modelling and simulation framework for fire events initiated by vegetation and electricity network interactions. *Fire*, 6(2), 61. [doi:10.3390/fire6020061](https://doi.org/10.3390/fire6020061) [Journal article]{.tag}
+1. **Marchiori, D.** (2022). Meta-analysis of clinical phenotype and patient survival in neurodevelopmental disorder with microcephaly, arthrogryposis, and structural brain anomalies due to bi-allelic loss of function variants in SMPD4. *medRxiv*. [doi:10.1101/2022.10.08.22280875](https://doi.org/10.1101/2022.10.08.22280875) [Preprint]{.tag}
+1. **Marchiori, D.** (2022). deanmarchiori/SMPD4: Release v2.1.0. *Zenodo*. [doi:10.5281/zenodo.7071092](https://doi.org/10.5281/zenodo.7071092) [Software]{.tag}
+1. Wickramasuriya, R. & **Marchiori, D.** (2019). Automated detection of business-relevant outliers in e-commerce conversion rate. *arXiv*. [doi:10.48550/arXiv.1905.05938](https://doi.org/10.48550/arXiv.1905.05938) [Preprint]{.tag}
 :::
 
 ## Research software
