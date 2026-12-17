@@ -157,6 +157,12 @@ a:hover {
     color: $body-color;
   }
 
+  // Keep secondary links (e.g. DOIs) clickable above the stretched title link
+  .tile-meta a {
+    position: relative;
+    z-index: 2;
+  }
+
   a.tile-title:hover {
     color: $primary;
     text-decoration: none;
