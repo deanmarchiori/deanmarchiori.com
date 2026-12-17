@@ -1,0 +1,15 @@
+/*-- scss:defaults --*/
+// Dark-mode overrides; layered after theme.scss in _quarto.yml.
+$body-bg: #0f1419;
+$body-color: #d5dce3;
+$primary: #8cb8e6;
+$border-color: #26313c;
+
+$navbar-fg: #b4bec8;
+
+$muted: #9aa6b2;
+$tile-bg: #161d24;
+$tile-border: #26313c;
+$tile-shadow: none;
+$tile-shadow-hover: 0 8px 24px rgba(0, 0, 0, 0.45);
+$accent-soft: rgba(140, 184, 230, 0.10);

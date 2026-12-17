@@ -4,31 +4,41 @@ project:
 website:
   title: "Dean Marchiori"
   site-url: "https://www.deanmarchiori.com"
-  description: "Data Science and Statistical Consulting"
+  description: "Statistician working in computational statistics and applied mathematical modelling."
   open-graph: true
   image: "img/profile.png"
   twitter-card:
     image: "img/profile.png"
   page-footer:
-    center: "Copyright 2025, Dean Marchiori"
+    left: "© Dean Marchiori"
   navbar:
-    background: "#ffffff"
     search: false
-    title: false
     pinned: false
-    border: false
     left:
       - text: "Home"
         href: index.qmd
+      - text: "Research"
+        href: research.qmd
+      - text: "Talks"
+        href: talks.qmd
       - text: "Blog"
         href: posts/index.qmd
-      - text: "Consulting"
-        href: consulting/index.qmd
-format: 
-  html: 
+    right:
+      - icon: github
+        href: https://github.com/deanmarchiori
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/deanmarchiori
+        aria-label: LinkedIn
+      - icon: envelope
+        href: mailto:dean@wavedatalabs.com.au
+        aria-label: Email
+
+format:
+  html:
+    theme:
+      light: [cosmo, theme.scss]
+      dark: [cosmo, theme.scss, theme-dark.scss]
     page-layout: article
-    theme: default 
-    css: styles.css
-    
-
-
+    toc: false
+    include-after-body: _includes/scroll-reveal.html

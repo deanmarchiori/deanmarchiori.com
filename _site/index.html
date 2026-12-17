@@ -30,14 +30,20 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-listing/list.min.js"></script>
+<script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-2f5df379a58b258e96c21c0638c20c03.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-2f5df379a58b258e96c21c0638c20c03.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b53751a350365c71b6c909e95f209ed1.css" rel="prefetch" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-27fbc0501b312a369f22d9032ada1d8b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-a02e9c582819d8115b84c3bfc2771292.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-67d91e05ead006a78716db64e1143461.min.css" rel="prefetch" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/quarto-contrib/academicons-1.9.4/all.css" rel="stylesheet">
+<link href="site_libs/quarto-contrib/academicons-1.9.4/size.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -65,17 +71,74 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script>
 
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-recent-posts .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
 
-<link rel="stylesheet" href="styles.css">
+    const options = {
+      valueNames: ['listing-image','listing-author','listing-title','listing-subtitle',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      
+      searchColumns: ["listing-title","listing-author","listing-date","listing-image","listing-description"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-recent-posts'] = new List('listing-recent-posts', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  </script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
 <meta property="og:title" content="Dean Marchiori">
-<meta property="og:description" content="Applied Statistician | Data Scientist">
-<meta property="og:image" content="https://www.deanmarchiori.com/img/profile.png">
+<meta property="og:description" content="Statistician | Data Scientist">
+<meta property="og:image" content="https://www.deanmarchiori.com/posts/2025-03-05-star-ratings/featured.png">
 <meta property="og:site_name" content="Dean Marchiori">
-<meta property="og:image:height" content="814">
-<meta property="og:image:width" content="848">
+<meta property="og:image:height" content="1350">
+<meta property="og:image:width" content="1080">
 <meta name="twitter:title" content="Dean Marchiori">
-<meta name="twitter:description" content="Applied Statistician | Data Scientist">
+<meta name="twitter:description" content="Statistician | Data Scientist">
 <meta name="twitter:image" content="https://www.deanmarchiori.com/img/profile.png">
 <meta name="twitter:image-height" content="814">
 <meta name="twitter:image-width" content="848">
@@ -88,6 +151,11 @@ ul.task-list li input[type="checkbox"] {
   <header id="quarto-header" class="headroom fixed-top">
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Dean Marchiori</span>
+    </a>
+  </div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
@@ -98,16 +166,38 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="./research.html"> 
+<span class="menu-text">Research</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./talks.html"> 
+<span class="menu-text">Talks</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="./posts/index.html"> 
 <span class="menu-text">Blog</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./consulting/index.html"> 
-<span class="menu-text">Consulting</span></a>
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/deanmarchiori"> <i class="bi bi-github" role="img" aria-label="GitHub">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/deanmarchiori"> <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="mailto:dean@wavedatalabs.com.au"> <i class="bi bi-envelope" role="img" aria-label="Email">
+</i> 
+<span class="menu-text"></span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
 </div>
       </div> <!-- /container-fluid -->
     </nav>
@@ -125,127 +215,185 @@ ul.task-list li input[type="checkbox"] {
 
 <div class="quarto-about-jolla">
   <img src="img/profile.png" class="about-image
-  round " style="height: 15em; width: 15em;">
+  round " style="height: 14em; width: 14em;">
  <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Dean Marchiori</h1>
-<p class="subtitle lead">Applied Statistician | Data Scientist</p>
+<p class="subtitle lead">Statistician | Data Scientist</p>
 </div>
 <div class="quarto-title-meta">
   </div>
-</header><div id="hero-heading">
-<p>I’m a specialist independent consultant working with clients on complex problems across data science, applied mathematics, R programming, statistical modelling &amp; machine learning.</p>
-<p>If you are interested in hiring me for a project get in touch: <a href="mailto:dean@wavedatalabs.com.au">dean@wavedatalabs.com.au</a></p>
+</header><div id="hero">
 </div> 
   <hr class="about-sep">
    <div class="about-links">
-  <a href="mailto:dean@wavedatalabs.com.au" class="about-link" rel="" target="">
-    <i class="bi bi-envelope"></i>
-     <span class="about-link-text">Contact Me</span>
-  </a>
-  <a href="https://calendly.com/wavedata/meeting" class="about-link" rel="" target="">
-    <i class="bi bi-calendar"></i>
-     <span class="about-link-text">Book a meeting</span>
+  <a href="https://github.com/deanmarchiori" class="about-link" rel="" target="">
+    <i class="bi bi-github"></i>
+     <span class="about-link-text">GitHub</span>
   </a>
   <a href="https://www.linkedin.com/in/deanmarchiori" class="about-link" rel="" target="">
     <i class="bi bi-linkedin"></i>
      <span class="about-link-text">LinkedIn</span>
   </a>
-  <a href="https://github.com/deanmarchiori" class="about-link" rel="" target="">
-    <i class="bi bi-github"></i>
-     <span class="about-link-text">Github</span>
+  <a href="mailto:dean@wavedatalabs.com.au" class="about-link" rel="" target="">
+    <i class="bi bi-envelope"></i>
+     <span class="about-link-text">Email</span>
+  </a>
+  <a href="https://orcid.org/0000-0002-3430-7225" class="about-link" rel="" target="">
+     <span class="about-link-text"><i class="ai  ai-orcid" aria-label="orcid"></i> ORCID</span>
+  </a>
+  <a href="https://scholar.google.com/citations?user=gv7vf_QAAAAJ" class="about-link" rel="" target="">
+     <span class="about-link-text"><i class="ai  ai-google-scholar" aria-label="google-scholar"></i> Google Scholar</span>
   </a>
 </div>
 </div>
 
 <section id="bio" class="level2">
 <h2 data-anchor-id="bio">Bio</h2>
-<p>Dean Marchiori is a Statistician specialising in computational statistics and applied mathematical modelling. He is Director and Principal Data Scientist at <a href="https://www.wavedatalabs.com.au/">Wave Data Labs</a>, Lead Data Scientist for the South Eastern Sydney Local Health District with NSW Health and Co-Chair of the Section for Statistical Computing and Visualisation with the Statistical Society of Australia. Dean obtained his Bachelor of Science in Mathematics with University Medal from Charles Sturt University. He also holds a Master of Applied Finance degree, and a Master of Applied Statistics from Macquarie University where he was awarded the Julian Leslie Prize in Statistics, and served as a sessional teaching academic in the School of Mathematical and Physical Sciences. Dean holds the <a href="https://statsoc.org.au/Professional-accreditation">Accredited Statistician (AStat)</a> qualification from the Statistical Society of Australia and was named one of the top 10 analytics professionals in Australia by the <a href="https://www.iapa.org.au/">Institute of Analytics Professionals of Australia (IAPA)</a>.</p>
+<p>Dean Marchiori is an applied statistician and mathematician specialising in time series forecasting, biostatistics and operations research. Dean is a university medalist in Mathematics and recipient of the Julian Leslie Prize in Statistics. He is Director and Principal Data Scientist at <a href="https://www.wavedatalabs.com.au/">Wave Data Labs</a>, Lead Data Scientist for the South Eastern Sydney Local Health District with NSW Health and Co-Chair of the Section for Statistical Computing and Visualisation with the Statistical Society of Australia. Dean obtained his Bachelor of Science in Mathematics from Charles Sturt University and Master of Applied Statistics from Macquarie University where he later served as a sessional teaching academic in the School of Mathematical and Physical Sciences. He also holds a Master’s degree in Applied Finance specialising in financial market economics and trading. Dean holds the <a href="https://statsoc.org.au/Professional-accreditation">Accredited Statistician (AStat)</a> qualification from the Statistical Society of Australia and was named one of the top 10 analytics professionals in Australia by the <a href="https://www.iapa.org.au/">Institute of Analytics Professionals of Australia (IAPA)</a>. Outside of work Dean is an active surf rescue lifesaver and has received Australia Day honours and an Order of Australia commendation for his work as a volunteer first responder with St John Ambulance NSW.</p>
 </section>
 <section id="consulting" class="level2">
-<h2 data-anchor-id="consulting"><a href="consulting/">Consulting</a></h2>
-<p>If you are interested in my work you can read some case studies, or see what my clients have to say about working with me on my <a href="./consulting/index.html">consulting page</a>. Below are some recent projects delivered.</p>
-<ul>
-<li>🕵 <a href="consulting/2024-01-01-service-2/"><strong>Anomaly detection and cluster analysis for financial crime detection:</strong></a> I built an automated system to detect suspicious companies and complex shell relationships.</li>
-<li>🔥 <a href="consulting/2024-01-01-service-1/"><strong>Australian Bushfire Risk Analysis &amp; Mapping:</strong></a> This interactive analysis was the first of its kind to highlight bushfire planning risk for the entire Australian mainland and recieved nationwide media coverage.<br>
-</li>
-<li>🦟 <a href="consulting/2024-10-11-eco/"><strong>Data Systems and Analytics for Vector-Borne Disease Threat Reduction:</strong></a> I partnered with EcoHealth Alliance on a major scientific research project focused on two WHO priority zoonoses, Rift Valley fever virus and Crimean-Congo hemorrhagic fever virus.</li>
-<li>👶 <a href="consulting/2024-01-01-service-4/"><strong>Analysis and mapping of access to Assisted Reproductive Technologies:</strong></a> Did you know over half a million Australians live more than 240km from an Assisted reproductive technology clinic and would likely have to sleep nearby in order to visit.</li>
-</ul>
+<h2 data-anchor-id="consulting">Consulting</h2>
+<p>I take on a limited number of statistical and mathematical modelling projects through my consulting practice <a href="https://www.wavedatalabs.com.au/">Wave Data Labs</a>.</p>
+<p>If you are interested in hiring me, get in touch at <a href="mailto:dean@wavedatalabs.com.au">dean@wavedatalabs.com.au</a>.</p>
 </section>
-<section id="blog" class="level2">
-<h2 data-anchor-id="blog"><a href="posts/">Blog</a></h2>
-<p>I occassionally write <a href="./posts/">blog posts</a> about data and statistics. Some of my greatest hits are below:</p>
-<ul>
-<li>🥊 <a href="posts/2023-06-02-man-vs-ml-20230619T002502Z-001/2023-06-02-man-vs-ml/"><strong>Man vs Machine Learning:</strong></a> I went head-to-head with Microsoft’s AutoML platform in a predictive modelling challenge - and won! (sort of)<br>
-</li>
-<li>🏠 <a href="posts/2025-03-05-star-ratings/"><strong>How to book an Airbnb with Math:</strong></a> Choosing an Airbnb using mathematical analysis of user review data.<br>
-</li>
-<li>🌏 <a href="posts/2023-09-17-geolocating/"><strong>Geolocating Sydney’s weirdest property:</strong></a> Using Open Street Map and R to geolocate a tweet of Sydney’s strangest house.<br>
-</li>
-<li>🔧 <a href="posts/2024-12-02-r-docker/"><strong>Integrating R with Modern Tech Stacks:</strong></a> A Practical Guide to Using R and Docker for Integrating Statistical Analysis into Modern Tech Stacks.</li>
-</ul>
+<section id="writing" class="level2">
+<h2 data-anchor-id="writing"><a href="./posts/index.html">Writing</a></h2>
+<div id="listing-recent-posts" class="quarto-listing quarto-listing-container-grid">
+<div class="list grid quarto-listing-cols-3">
+<div class="g-col-1" data-index="0" data-categories="YW5hbHlzaXMlMkNSJTJDYmF5ZXNpYW4=" data-listing-date-sort="1741093200000" data-listing-file-modified-sort="1775088009045" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="13" data-listing-word-count-sort="2497">
+<a href="./posts/2025-03-05-star-ratings/index.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="./posts/2025-03-05-star-ratings/featured.png" class="thumbnail-image card-img" style="height: 160px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Choosing an Airbnb using mathematical analysis of review data
+</h5>
+<div class="card-subtitle listing-subtitle">
+★★★★★
+</div>
+<div class="card-attribution card-text-small start">
+<div class="listing-author">
+Dean Marchiori
+</div>
+</div>
+</div>
+</div>
+</a>
+</div>
+<div class="g-col-1" data-index="1" data-categories="UiUyQ09TTQ==" data-listing-date-sort="1694872800000" data-listing-file-modified-sort="1725428481823" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="747">
+<a href="./posts/2023-09-17-geolocating/index.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="./posts/2023-09-17-geolocating/featured.png" class="thumbnail-image card-img" style="height: 160px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Geolocating Sydney’s weirdest property
+</h5>
+<div class="card-subtitle listing-subtitle">
+Using Open Street Map and R to geolocate an image
+</div>
+<div class="card-attribution card-text-small start">
+<div class="listing-author">
+Dean Marchiori
+</div>
+</div>
+</div>
+</div>
+</a>
+</div>
+<div class="g-col-1" data-index="2" data-categories="UiUyQ2F6dXJlJTJDdGltZSUyMHNlcmllcw==" data-listing-date-sort="1685628000000" data-listing-file-modified-sort="1741757637726" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="10" data-listing-word-count-sort="1907">
+<a href="./posts/2023-06-02-man-vs-ml/index.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="./posts/2023-06-02-man-vs-ml/featured.png" class="thumbnail-image card-img" style="height: 160px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Man vs Machine Learning
+</h5>
+<div class="card-subtitle listing-subtitle">
+I went head-to-head with Microsoft’s AutoML platform in a predictive modelling challenge.
+</div>
+<div class="card-attribution card-text-small start">
+<div class="listing-author">
+Dean Marchiori
+</div>
+</div>
+</div>
+</div>
+</a>
+</div>
+</div>
+<div class="listing-no-matching d-none">
+No matching items
+</div>
+</div>
 </section>
-<section id="open-source" class="level2">
-<h2 data-anchor-id="open-source">Open Source</h2>
-<p>If you would like to see how I code, all of my public projects are hosted on <a href="https://github.com/deanmarchiori">Github</a></p>
-<ul>
-<li>⚙️ <a href="https://github.com/deanmarchiori/r-model-template"><strong>End-to-End MLOps in R:</strong></a> A full example project of end-to-end MLOps model deployment in R.</li>
-<li>📘 <a href="https://datasciworkflows.netlify.app/"><strong>Data Science Workflows in R:</strong></a> An introduction to deploying production quality R code.</li>
-<li>☀️ <a href="https://docs.ropensci.org/weatherOz/"><strong>{weatherOz}:</strong></a> An API Client for Australian Weather and Climate Data Resources. [R Package, co-author]<br>
-</li>
-<li>🐶 <a href="https://deanmarchiori.shinyapps.io/blueysearch/"><strong>bluey-search:</strong></a> Does your child explain Bluey episodes to you but you have no idea what episode they are talking about and can’t handle flicking through all 130 of them? Problem solved. [shiny app, author]</li>
-<li>📋 <a href="https://github.com/deanmarchiori/analysis-flow"><strong>analysis-flow:</strong></a> Data Analysis Workflows &amp; Reproducibility Learning Resources. [resource list]</li>
-</ul>
+<section id="selected-publications" class="level2">
+<h2 data-anchor-id="selected-publications"><a href="./research.html">Selected publications</a></h2>
+<div class="pub-list">
+<ol type="1">
+<li>Pires, R., … <strong>Marchiori, D.</strong>, … &amp; Sparks, A. H. (2024). weatherOz: An API client for Australian weather and climate data resources in R. <em>Journal of Open Source Software</em>, 9(98), 6717. <a href="https://doi.org/10.21105/joss.06717">doi:10.21105/joss.06717</a> <span class="tag">Journal article</span></li>
+<li>Wilson, R., Wickramasuriya, R. &amp; <strong>Marchiori, D.</strong> (2023). An empirical modelling and simulation framework for fire events initiated by vegetation and electricity network interactions. <em>Fire</em>, 6(2), 61. <a href="https://doi.org/10.3390/fire6020061">doi:10.3390/fire6020061</a> <span class="tag">Journal article</span></li>
+<li><strong>Marchiori, D.</strong> (2022). Meta-analysis of clinical phenotype and patient survival in neurodevelopmental disorder with microcephaly, arthrogryposis, and structural brain anomalies due to bi-allelic loss of function variants in SMPD4. <em>medRxiv</em>. <a href="https://doi.org/10.1101/2022.10.08.22280875">doi:10.1101/2022.10.08.22280875</a> <span class="tag">Preprint</span></li>
+</ol>
+</div>
+<p><a href="./research.html">All publications and research software →</a></p>
 </section>
-<section id="publications" class="level2">
-<h2 data-anchor-id="publications">Publications</h2>
-<p>To view a verified list of my scientific publications see <a href="https://orcid.org/0000-0002-3430-7225">ORCiD</a></p>
+<section id="recent-talks" class="level2">
+<h2 data-anchor-id="recent-talks"><a href="./talks.html">Recent talks</a></h2>
+<div class="timeline">
 <ul>
-<li>Pires et al., (2024). <strong>weatherOz: An API Client for Australian Weather and Climate Data Resources in R</strong>. Journal of Open Source Software, 9(98), 6717, <a href="https://doi.org/10.21105/joss.06717">https://doi.org/10.21105/joss.06717</a><br>
-</li>
-<li>Wilson R, Wickramasuriya R, Marchiori D. <strong>An Empirical Modelling and Simulation Framework for Fire Events Initiated by Vegetation and Electricity Network Interactions.</strong> Fire. 2023; 6(2):61. <a href="https://doi.org/10.3390/fire6020061">https://doi.org/10.3390/fire6020061</a><br>
-</li>
-<li>Marchiori, D. (2022). <strong>Meta-Analysis of Clinical Phenotype and Patient Survival in Neurodevelopmental Disorder with Microcephaly, Arthrogryposis, and Structural Brain Anomalies Due to Bi-allelic Loss of Function Variants in SMPD4.</strong> medRxiv, 2022-10. <a href="https://doi.org/10.1101/2022.10.08.22280875">https://doi.org/10.1101/2022.10.08.22280875</a></li>
+<li><span class="when">Nov 2026</span> <strong>Co-organiser</strong> · <a href="https://statsocaus.github.io/oceaniar-2026/">OceaniaR 2026 Dev Day and Hackathon</a>, Monash University, Melbourne.</li>
+<li><span class="when">Nov 2026</span> <strong>Invited Workshop</strong> · <em>Surviving Survival Analysis - A Hands-On Introduction with R</em>, <a href="https://wombat.numbat.space/">WOMBAT 2026</a>, Monash University, Melbourne. [<a href="https://deanmarchiori.github.io/intro-survival-analysis/">Resources</a>]</li>
+<li><span class="when">Nov 2025</span> <strong>Contributed talk</strong> · <a href="https://biometricsociety.org.au/conference2025/">Biometrics in the Bush Capital</a>, the biennial conference of the International Biometric Society (Australasian Region), ANU, Canberra. [<a href="https://deanmarchiori.github.io/biometrics-2025-talk">Slides</a>]</li>
 </ul>
+</div>
+<p><a href="./talks.html">All talks and workshops →</a></p>
 </section>
-<section id="talks" class="level2">
-<h2 data-anchor-id="talks">Talks</h2>
-<p>Below are some invited talks, workshops and other events of note:</p>
-<ul>
-<li><strong>2025-11-25:</strong> I gave a contributed talk at the <a href="https://biometricsociety.org.au/conference2025/">Biometrics in the Bush Capital</a> conference at ANU in Canberra. The Australasian Region Biometrics conference is a biennial conference sponsored by the International Biometric Society (Australasian Region). The conference is a forum for biometricians, statisticians, and those interested in the development and application of statistical and mathematical theory and methods to problems in the biosciences. [<a href="https://deanmarchiori.github.io/biometrics-2025-talk">Slides</a>]</li>
-<li><strong>2025-11-23:</strong> I co-organised the <a href="https://statsocaus.github.io/oceaniar-hack-2025/">2025 OceaniaR</a> Dev Day and hackathon at ANU in Canberra. The event had a focus on promoting projects and participation from R users in the Oceania region including Australia, New Zealand and the Pacific Islands</li>
-<li><strong>2025-09-29:</strong> I delivered a half-day workshop for <a href="https://wombat2025.numbat.space/">WOMBAT2025</a> the Workshop Organised by the Monash Business Analytics Team (WOMBAT). The title was <em>Introduction to Regression Analysis in R</em>. [<a href="https://deanmarchiori.github.io/regression_course/">Resources</a>]<br>
-</li>
-<li><strong>2024-10-22:</strong> I was invited to deliver a half-day workshop for <a href="https://wombat2024.numbat.space/tutorial_AM3.html">WOMBAT2024</a> the Workshop Organised by the Monash Business Analytics Team (WOMBAT). The title was <em>Turning R code into production quality software</em>. [<a href="https://datasciworkflows.netlify.app/">Resources</a>]<br>
-</li>
-<li><strong>2024-10-21:</strong> I co-organised the first <a href="https://statsocaus.github.io/oceaniaR-hack/">OceaniaR Hackathon</a> day in Melbourne, the event had a focus on promoting projects and participation from R users in the Oceania region including Australia, New Zealand and the Pacific Islands. [<a href="https://github.com/StatSocAus/oceaniaR-hack">repo</a>]<br>
-</li>
-<li><strong>2023-12-01:</strong> I gave a half-day workshop for the <a href="https://statsoc.org.au/event-5490184">Statistical Society of Australia</a> on <em>Deploying your model code into production with Microsoft Azure</em> [<a href="https://github.com/StatSocAus/tutorial_deploywithazure">Resources</a>]<br>
-</li>
-<li><strong>2022-11-08:</strong> I gave a talk called <em>BlueySearch: how to build and deploy a basic data science backed web app in R</em> at the Siligong Data Tech Meetup in Wollongong. [<a href="https://github.com/deanmarchiori/siligong-data-talk">slides</a>]<br>
-</li>
-<li><strong>2021-01-21:</strong> I gave a lightning talk at <a href="https://cloud.rstudio.com/resources/rstudioglobal-2021/">rstudio::global</a> conference called <em>How reproducible am I? A retrospective on a year of commercial data science projects in R</em> [<a href="https://youtu.be/4T8gz9AmNOA">video</a>]<br>
-</li>
-<li><strong>2021-12-01:</strong> I presented at the Statistical Society of Australia’s <a href="https://www.statsoc.org.au/event-4559340">Early Career and Student Statisticians Career Event 2021</a> in Sydney.</li>
-<li><strong>2021-12-01:</strong> I was interviewed on the <a href="https://pod.link/1561894306">Keeping Up With Data</a> podcast. [<a href="https://pod.link/1561894306">video</a>]<br>
-</li>
-<li><strong>2019-11-28:</strong> I gave an invited talk titled <em>Pearls and pitfalls of time series analysis using Google Analytics data</em> at <a href="https://www.monash.edu/business/events/past-events/general/wombat2019">WOMBAT2019</a> workshop organised by the Monash Business Analytics Team, at the State Library Victoria. [<a href="https://github.com/deanmarchiori/WOMBAT2019">slides</a>]</li>
-<li><strong>2018-10-16:</strong> I Presented a seminar titled <em>Unsupervised outlier detection systems for e-commerce</em> as part of the SMART Seminar Series at the University of Wollongong. [<a href="https://youtu.be/BMODMydyrR8">video</a>]</li>
-</ul>
-<p>Featured interviews and talks:</p>
-<iframe width="560" height="315" src="https://www.youtube.com/embed/QC6yLHkG3u8?si=XqBinGF_ge-y8BWl&amp;start=67" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="">
-</iframe>
-<iframe width="560" height="315" src="https://www.youtube.com/embed/4T8gz9AmNOA?si=wx0Qm7Wz7C6c9rex" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="">
-</iframe>
-<iframe width="560" height="315" src="https://www.youtube.com/embed/BMODMydyrR8?si=IRV6JHQs5c_BjR2P" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="">
-</iframe>
+<section id="research-interests" class="level2">
+<h2 data-anchor-id="research-interests">Research interests</h2>
+<div class="chips">
+<p><span>R Programming</span> <span>Statistical modelling and simulation</span> <span>Geospatial Statistics</span> <span>Biostatistics</span> <span>Reproducible research software</span> <span>Queuing theory</span> <span>Operations Research</span></p>
+</div>
+
 
 
 
 </section>
 
 </main> <!-- /main -->
+<script>
+// Fade tiles and list items in as they scroll into view.
+// Skipped entirely if the browser lacks IntersectionObserver or the user prefers reduced motion,
+// so content is never hidden without JS.
+(function () {
+  if (!("IntersectionObserver" in window) ||
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  var els = document.querySelectorAll(".tile, .timeline li, .quarto-grid-item");
+  if (!els.length) return;
+
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-visible");
+        io.unobserve(entry.target);
+      }
+    });
+  }, { rootMargin: "0px 0px -40px 0px" });
+
+  els.forEach(function (el) {
+    el.classList.add("reveal");
+    io.observe(el);
+  });
+  document.documentElement.classList.add("reveal-ready");
+})();
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
   const toggleBodyColorMode = (bsSheetEl) => {
@@ -266,6 +414,150 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
+  const disableStylesheet = (stylesheets) => {
+    for (let i=0; i < stylesheets.length; i++) {
+      const stylesheet = stylesheets[i];
+      stylesheet.rel = 'prefetch';
+    }
+  }
+  const enableStylesheet = (stylesheets) => {
+    for (let i=0; i < stylesheets.length; i++) {
+      const stylesheet = stylesheets[i];
+      stylesheet.rel = 'stylesheet';
+    }
+  }
+  const manageTransitions = (selector, allowTransitions) => {
+    const els = window.document.querySelectorAll(selector);
+    for (let i=0; i < els.length; i++) {
+      const el = els[i];
+      if (allowTransitions) {
+        el.classList.remove('notransition');
+      } else {
+        el.classList.add('notransition');
+      }
+    }
+  }
+  const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+    const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+    const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+    let newTheme = '';
+    if(darkModeDefault) {
+      newTheme = isAlternate ? baseTheme : alternateTheme;
+    } else {
+      newTheme = isAlternate ? alternateTheme : baseTheme;
+    }
+    const changeGiscusTheme = () => {
+      // From: https://github.com/giscus/giscus/issues/336
+      const sendMessage = (message) => {
+        const iframe = document.querySelector('iframe.giscus-frame');
+        if (!iframe) return;
+        iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+      }
+      sendMessage({
+        setConfig: {
+          theme: newTheme
+        }
+      });
+    }
+    const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+    if (isGiscussLoaded) {
+      changeGiscusTheme();
+    }
+  }
+  const toggleColorMode = (alternate) => {
+    // Switch the stylesheets
+    const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+    manageTransitions('#quarto-margin-sidebar .nav-link', false);
+    if (alternate) {
+      enableStylesheet(alternateStylesheets);
+      for (const sheetNode of alternateStylesheets) {
+        if (sheetNode.id === "quarto-bootstrap") {
+          toggleBodyColorMode(sheetNode);
+        }
+      }
+    } else {
+      disableStylesheet(alternateStylesheets);
+      toggleBodyColorPrimary();
+    }
+    manageTransitions('#quarto-margin-sidebar .nav-link', true);
+    // Switch the toggles
+    const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+    for (let i=0; i < toggles.length; i++) {
+      const toggle = toggles[i];
+      if (toggle) {
+        if (alternate) {
+          toggle.classList.add("alternate");     
+        } else {
+          toggle.classList.remove("alternate");
+        }
+      }
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455)
+    if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+      manageTransitions("body", false);
+      window.scrollTo(0, 1);
+      setTimeout(() => {
+        window.scrollTo(0, 0);
+        manageTransitions("body", true);
+      }, 40);  
+    }
+  }
+  const isFileUrl = () => { 
+    return window.location.protocol === 'file:';
+  }
+  const hasAlternateSentinel = () => {  
+    let styleSentinel = getColorSchemeSentinel();
+    if (styleSentinel !== null) {
+      return styleSentinel === "alternate";
+    } else {
+      return false;
+    }
+  }
+  const setStyleSentinel = (alternate) => {
+    const value = alternate ? "alternate" : "default";
+    if (!isFileUrl()) {
+      window.localStorage.setItem("quarto-color-scheme", value);
+    } else {
+      localAlternateSentinel = value;
+    }
+  }
+  const getColorSchemeSentinel = () => {
+    if (!isFileUrl()) {
+      const storageValue = window.localStorage.getItem("quarto-color-scheme");
+      return storageValue != null ? storageValue : localAlternateSentinel;
+    } else {
+      return localAlternateSentinel;
+    }
+  }
+  const darkModeDefault = false;
+  let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+  // Dark / light mode switch
+  window.quartoToggleColorScheme = () => {
+    // Read the current dark / light value 
+    let toAlternate = !hasAlternateSentinel();
+    toggleColorMode(toAlternate);
+    setStyleSentinel(toAlternate);
+    toggleGiscusIfUsed(toAlternate, darkModeDefault);
+  };
+  // Ensure there is a toggle, if there isn't float one in the top right
+  if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+    const a = window.document.createElement('a');
+    a.classList.add('top-right');
+    a.classList.add('quarto-color-scheme-toggle');
+    a.href = "";
+    a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+    const i = window.document.createElement("i");
+    i.classList.add('bi');
+    a.appendChild(i);
+    window.document.body.appendChild(a);
+  }
+  // Switch to dark mode if need be
+  if (hasAlternateSentinel()) {
+    toggleColorMode(true);
+  } else {
+    toggleColorMode(false);
+  }
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     
@@ -660,11 +952,11 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-      &nbsp;
-    </div>   
+<p>© Dean Marchiori</p>
+</div>   
     <div class="nav-footer-center">
-<p>Copyright 2025, Dean Marchiori</p>
-</div>
+      &nbsp;
+    </div>
     <div class="nav-footer-right">
       &nbsp;
     </div>
