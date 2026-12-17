@@ -1,19 +1,30 @@
 /*-- scss:defaults --*/
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap');
 
-$font-family-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-$headings-font-family: "Source Serif 4", Georgia, serif;
-$headings-font-weight: 600;
+// All variables use !default so theme-dark.scss can override them.
+$font-family-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif !default;
+$headings-font-family: "Source Serif 4", Georgia, serif !default;
+$headings-font-weight: 600 !default;
 
-$primary: #1f4e79;
-$body-color: #222831;
-$link-color: $primary;
-$link-decoration: none;
+$primary: #1f4e79 !default;
+$body-color: #222831 !default;
+$body-bg: #ffffff !default;
+$link-color: $primary !default;
+$link-decoration: none !default;
+$border-color: #e3e7ec !default;
 
-$navbar-bg: #ffffff;
-$navbar-fg: #4a5560;
-$navbar-hl: $primary;
-$footer-bg: #ffffff;
+$navbar-bg: $body-bg !default;
+$navbar-fg: #4a5560 !default;
+$navbar-hl: $primary !default;
+$footer-bg: $body-bg !default;
+
+// Site-specific tokens
+$muted: #5b6670 !default;
+$tile-bg: #ffffff !default;
+$tile-border: $border-color !default;
+$tile-shadow: 0 1px 2px rgba(16, 24, 40, 0.04), 0 1px 3px rgba(16, 24, 40, 0.06) !default;
+$tile-shadow-hover: 0 8px 24px rgba(16, 24, 40, 0.10) !default;
+$accent-soft: rgba(31, 78, 121, 0.08) !default;
 
 /*-- scss:rules --*/
 body {
@@ -21,9 +32,10 @@ body {
 }
 
 h2 {
-  margin-top: 2.5rem;
-  padding-bottom: 0.3rem;
-  border-bottom: 1px solid #e5e8eb;
+  margin-top: 3rem;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid $border-color;
 }
 
 h2 a {
@@ -32,10 +44,11 @@ h2 a {
 
 a:hover {
   text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .navbar {
-  border-bottom: 1px solid #e5e8eb;
+  border-bottom: 1px solid $border-color;
 }
 
 .navbar-title {
@@ -43,58 +56,221 @@ a:hover {
   font-weight: 600;
 }
 
-/* Home page: about block subtitle */
-.quarto-about-trestles .about-entity .about-subtitle,
-#title-block-header .subtitle {
-  color: #5b6670;
+.subtitle,
+.about-entity .about-subtitle {
+  color: $muted;
 }
 
-/* Publication and talk lists */
-.pub-list li,
-.talk-list li {
-  margin-bottom: 0.9rem;
+.muted {
+  color: $muted;
 }
 
-.small-muted {
-  color: #6c757d;
-  font-size: 0.9rem;
+// Small label used for venues, roles, preprint flags
+.tag {
+  display: inline-block;
+  padding: 0.1rem 0.55rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: $primary;
+  background: $accent-soft;
+  border-radius: 999px;
+  vertical-align: middle;
 }
 
-/* Consulting page testimonials */
-.testimonial-box {
-  background-color: #f8f9fa;
-  border: 1px solid #e5e8eb;
-  border-radius: 8px;
-  padding: 20px;
-  margin: 20px 0;
-}
-
-.testimonial-content {
+// Research interest chips
+.chips {
   display: flex;
-  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+
+  p {
+    display: contents;
+  }
+
+  span {
+    padding: 0.3rem 0.8rem;
+    font-size: 0.9rem;
+    border: 1px solid $tile-border;
+    border-radius: 999px;
+    background: $tile-bg;
+  }
 }
 
-.client-photo img {
-  width: 60px;
-  height: 60px;
-  border-radius: 50%;
-  margin-right: 20px;
-  margin-top: -50px;
-  object-fit: cover;
+// ---- Tiles ----------------------------------------------------------------
+.tile-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0 1.5rem;
 }
 
-.testimonial-text blockquote {
-  font-style: italic;
-  color: #555;
-  margin: 0;
+.tile-grid.wide {
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
 }
 
-.client-name {
-  font-weight: 600;
-  margin-top: 10px;
+.tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 1.1rem 1.2rem;
+  background: $tile-bg;
+  border: 1px solid $tile-border;
+  border-radius: 10px;
+  box-shadow: $tile-shadow;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+
+  p {
+    margin: 0;
+  }
+
+  .tile-eyebrow,
+  .tile-title,
+  .tile-meta {
+    display: block;
+  }
+
+  .tile-title {
+    margin: 0.3rem 0 0.5rem;
+  }
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: $tile-shadow-hover;
+    border-color: rgba($primary, 0.35);
+  }
+
+  .tile-eyebrow {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: $muted;
+  }
+
+  .tile-title {
+    font-family: $headings-font-family;
+    font-size: 1.1rem;
+    font-weight: 600;
+    line-height: 1.35;
+    color: $body-color;
+  }
+
+  a.tile-title:hover {
+    color: $primary;
+    text-decoration: none;
+  }
+
+  .tile-meta {
+    margin-top: auto;
+    font-size: 0.85rem;
+    color: $muted;
+  }
 }
 
-.shadow-image {
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-  border-radius: 8px;
+// Honours tiles: accent bar on the left
+.tile-grid.honours {
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+}
+
+.tile-grid.honours .tile {
+  border-left: 3px solid $primary;
+
+  .tile-title {
+    font-size: 1.05rem;
+  }
+}
+
+// Video tiles: no padding around the embed
+.tile-grid.videos .tile {
+  padding: 0;
+  overflow: hidden;
+
+  .quarto-video {
+    margin: 0;
+  }
+
+  .tile-meta {
+    padding: 0.7rem 1rem 0.9rem;
+  }
+}
+
+// ---- Publication list -----------------------------------------------------
+.pub-list ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.pub-list li {
+  padding: 0.9rem 0 0.9rem 1rem;
+  margin-bottom: 0.25rem;
+  border-left: 2px solid $tile-border;
+  transition: border-color 0.2s ease, background 0.2s ease;
+
+  &:hover {
+    border-left-color: $primary;
+    background: $accent-soft;
+  }
+}
+
+// ---- Timeline (talks) -----------------------------------------------------
+.timeline ul {
+  list-style: none;
+  padding-left: 0;
+  margin-left: 0.4rem;
+  border-left: 2px solid $tile-border;
+}
+
+.timeline li {
+  position: relative;
+  padding: 0 0 1.4rem 1.5rem;
+
+  &::before {
+    content: "";
+    position: absolute;
+    left: -7px;
+    top: 0.5rem;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: $body-bg;
+    border: 2px solid $primary;
+  }
+
+  .when {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    color: $muted;
+  }
+}
+
+// ---- Listing grid (recent posts) -------------------------------------------
+.quarto-grid-item.card {
+  background: $tile-bg;
+  border: 1px solid $tile-border;
+  border-radius: 10px;
+  box-shadow: $tile-shadow;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: $tile-shadow-hover;
+  }
+
+  .card-title {
+    font-family: $headings-font-family;
+  }
+}
+
+// ---- Scroll reveal (enabled by _includes/scroll-reveal.html) --------------
+.reveal-ready .reveal:not(.is-visible) {
+  opacity: 0;
+  transform: translateY(12px);
+}
+
+.reveal {
+  transition: opacity 0.5s ease, transform 0.5s ease;
 }

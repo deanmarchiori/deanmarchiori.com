@@ -36,10 +36,12 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-2f5df379a58b258e96c21c0638c20c03.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-2f5df379a58b258e96c21c0638c20c03.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b53751a350365c71b6c909e95f209ed1.css" rel="prefetch" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-96fbca6759c8123ae1fb39f1ad347c3a.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-d98ab22bdd28af9c71f1db277afb0c44.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-0237815a919f103df044d2c1b852ce3f.min.css" rel="prefetch" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -77,10 +79,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-date','listing-title',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-title-sort'] }],
-      page: 30,
-    pagination: { item: "<li class='page-item'><a class='page page-link' href='#'></a></li>" },
-      searchColumns: ["listing-date","listing-title","listing-author"],
+      valueNames: ['listing-date','listing-title','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      
+      searchColumns: ["listing-title","listing-author","listing-date","listing-image","listing-description"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -174,13 +175,10 @@ window.Quarto = {
     <a class="nav-link" href="./posts/index.html"> 
 <span class="menu-text">Blog</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./consulting/index.html"> 
-<span class="menu-text">Consulting</span></a>
-  </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
 </div>
       </div> <!-- /container-fluid -->
     </nav>
@@ -196,19 +194,21 @@ window.Quarto = {
 
 
 
-<div class="quarto-about-trestles">
-  <div class="about-entity">
-    <img src="img/profile.png" class="about-image
+<div class="quarto-about-jolla">
+  <img src="img/profile.png" class="about-image
   round " style="height: 14em; width: 14em;">
-<header id="title-block-header" class="quarto-title-block default">
+ <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Dean Marchiori</h1>
 <p class="subtitle lead">Accredited Statistician</p>
 </div>
 <div class="quarto-title-meta">
   </div>
-</header>
-    <div class="about-links">
+</header><div id="hero">
+<p>short description</p>
+</div> 
+  <hr class="about-sep">
+   <div class="about-links">
   <a href="https://orcid.org/0000-0002-3430-7225" class="about-link" rel="" target="">
     <i class="bi bi-journal-text"></i>
      <span class="about-link-text">ORCID</span>
@@ -226,89 +226,130 @@ window.Quarto = {
      <span class="about-link-text">Email</span>
   </a>
 </div>
-  </div>
-  <div class="about-contents"><div id="hero">
+</div>
+
+<section id="bio" class="level2">
+<h2 data-anchor-id="bio">Bio</h2>
 <p>Dean Marchiori is an Accredited Statistician whose work spans computational statistics, applied mathematical modelling and statistical software. His research applies rigorous quantitative methods to problems in public health, clinical genomics, environmental risk and climate data.</p>
 <p>He graduated in Mathematics with the <strong>University Medal</strong> from Charles Sturt University, and holds a Master of Applied Statistics from Macquarie University, where he received the <strong>Julian Leslie Prize in Statistics</strong> and taught as a sessional academic in the School of Mathematical and Physical Sciences. He also holds a Master of Applied Finance.</p>
 <p>Dean is Lead Data Scientist for the South Eastern Sydney Local Health District (NSW Health), Co-Chair of the Section for Statistical Computing and Visualisation of the Statistical Society of Australia, and Director of <a href="https://www.wavedatalabs.com.au/">Wave Data Labs</a>. He holds the <a href="https://statsoc.org.au/Professional-accreditation">Accredited Statistician (AStat)</a> qualification and was named one of the top 10 analytics professionals in Australia by the <a href="https://www.iapa.org.au/">Institute of Analytics Professionals of Australia</a>.</p>
-</div></div>
+<div class="tile-grid honours">
+<div class="tile">
+<p><span class="tile-eyebrow">Mathematics</span> <span class="tile-title">University Medal</span> <span class="tile-meta">Charles Sturt University</span></p>
 </div>
-
+<div class="tile">
+<p><span class="tile-eyebrow">Statistics</span> <span class="tile-title">Julian Leslie Prize</span> <span class="tile-meta">Macquarie University</span></p>
+</div>
+<div class="tile">
+<p><span class="tile-eyebrow">Accreditation</span> <span class="tile-title">Accredited Statistician (AStat)</span> <span class="tile-meta">Statistical Society of Australia</span></p>
+</div>
+<div class="tile">
+<p><span class="tile-eyebrow">Recognition</span> <span class="tile-title">Top 10 Analytics Professionals</span> <span class="tile-meta">IAPA, Australia</span></p>
+</div>
+</div>
+</section>
 <section id="research-interests" class="level2">
 <h2 data-anchor-id="research-interests">Research interests</h2>
-<p>Computational statistics · Statistical modelling and simulation · Spatial and environmental risk modelling · Biostatistics and meta-analysis · Reproducible research software</p>
+<div class="chips">
+<p><span>Computational statistics</span> <span>Statistical modelling and simulation</span> <span>Spatial and environmental risk</span> <span>Biostatistics and meta-analysis</span> <span>Reproducible research software</span></p>
+</div>
 </section>
 <section id="selected-publications" class="level2">
 <h2 data-anchor-id="selected-publications"><a href="./research.html">Selected publications</a></h2>
-<div class="pub-list">
-<ul>
-<li>Pires, R. et al.&nbsp;(2024). <strong>weatherOz: An API client for Australian weather and climate data resources in R.</strong> <em>Journal of Open Source Software</em>, 9(98), 6717. <a href="https://doi.org/10.21105/joss.06717">doi:10.21105/joss.06717</a></li>
-<li>Wilson, R., Wickramasuriya, R. &amp; Marchiori, D. (2023). <strong>An empirical modelling and simulation framework for fire events initiated by vegetation and electricity network interactions.</strong> <em>Fire</em>, 6(2), 61. <a href="https://doi.org/10.3390/fire6020061">doi:10.3390/fire6020061</a></li>
-<li>Marchiori, D. (2022). <strong>Meta-analysis of clinical phenotype and patient survival in neurodevelopmental disorder with microcephaly, arthrogryposis, and structural brain anomalies due to bi-allelic loss of function variants in SMPD4.</strong> <em>medRxiv</em>. <a href="https://doi.org/10.1101/2022.10.08.22280875">doi:10.1101/2022.10.08.22280875</a></li>
-</ul>
+<div class="tile-grid wide">
+<div class="tile">
+<p><span class="tile-eyebrow">Journal of Open Source Software · 2024</span> <a href="https://doi.org/10.21105/joss.06717" class="tile-title stretched-link">weatherOz: An API client for Australian weather and climate data resources in R</a> <span class="tile-meta">Pires, R. et al.</span></p>
+</div>
+<div class="tile">
+<p><span class="tile-eyebrow">Fire · 2023</span> <a href="https://doi.org/10.3390/fire6020061" class="tile-title stretched-link">An empirical modelling and simulation framework for fire events initiated by vegetation and electricity network interactions</a> <span class="tile-meta">Wilson, R., Wickramasuriya, R. &amp; Marchiori, D.</span></p>
+</div>
+<div class="tile">
+<p><span class="tile-eyebrow">medRxiv preprint · 2022</span> <a href="https://doi.org/10.1101/2022.10.08.22280875" class="tile-title stretched-link">Meta-analysis of clinical phenotype and patient survival in SMPD4-related neurodevelopmental disorder</a> <span class="tile-meta">Marchiori, D.</span></p>
+</div>
 </div>
 <p><a href="./research.html">All publications and research software →</a></p>
 </section>
 <section id="recent-talks" class="level2">
 <h2 data-anchor-id="recent-talks"><a href="./talks.html">Recent talks</a></h2>
-<div class="talk-list">
+<div class="timeline">
 <ul>
-<li><strong>2025</strong> · Contributed talk, <em>Biometrics in the Bush Capital</em>, International Biometric Society (Australasian Region) conference, ANU. [<a href="https://deanmarchiori.github.io/biometrics-2025-talk">Slides</a>]</li>
-<li><strong>2025</strong> · Workshop, <em>Introduction to Regression Analysis in R</em>, WOMBAT 2025, Monash University. [<a href="https://deanmarchiori.github.io/regression_course/">Resources</a>]</li>
-<li><strong>2024</strong> · Invited workshop, <em>Turning R code into production quality software</em>, WOMBAT 2024, Monash University. [<a href="https://datasciworkflows.netlify.app/">Resources</a>]</li>
+<li><span class="when">Nov 2025</span> <strong>Contributed talk</strong> · <em>Biometrics in the Bush Capital</em>, International Biometric Society (Australasian Region) conference, ANU. [<a href="https://deanmarchiori.github.io/biometrics-2025-talk">Slides</a>]</li>
+<li><span class="when">Sep 2025</span> <strong>Workshop</strong> · <em>Introduction to Regression Analysis in R</em>, WOMBAT 2025, Monash University. [<a href="https://deanmarchiori.github.io/regression_course/">Resources</a>]</li>
+<li><span class="when">Oct 2024</span> <strong>Invited workshop</strong> · <em>Turning R code into production quality software</em>, WOMBAT 2024, Monash University. [<a href="https://datasciworkflows.netlify.app/">Resources</a>]</li>
 </ul>
 </div>
 <p><a href="./talks.html">All talks and workshops →</a></p>
 </section>
 <section id="writing" class="level2">
 <h2 data-anchor-id="writing"><a href="./posts/index.html">Writing</a></h2>
-<div id="listing-recent-posts" class="quarto-listing quarto-listing-container-table">
-<table class="quarto-listing-table table">
-<thead>
-<tr>
-<th>
-Date
-</th>
-<th>
-Title
-</th>
-</tr>
-</thead>
-<tbody class="list">
-<tr data-index="0" data-categories="cHl0aG9uJTJDZGVlcGxlYXJuaW5n" data-listing-date-sort="1750168800000" data-listing-file-modified-sort="1775088009185" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="657" data-listing-title-sort="Real-time Computer Vision AI" data-listing-filename-sort="index.qmd">
-<td>
-<span class="listing-date">Jun 18, 2025</span>
-</td>
-<td>
-<a href="./posts/2025-06-18-yolo/index.html" class="title listing-title">Real-time Computer Vision AI</a>
-</td>
-</tr>
-<tr data-index="1" data-categories="YW5hbHlzaXMlMkNSJTJDYmF5ZXNpYW4=" data-listing-date-sort="1747749600000" data-listing-file-modified-sort="1775088009063" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="11" data-listing-word-count-sort="2158" data-listing-title-sort="Bayesian numerical estimation of fat-tailed distributions" data-listing-filename-sort="index.qmd">
-<td>
-<span class="listing-date">May 21, 2025</span>
-</td>
-<td>
-<a href="./posts/2025-05-21-find-the-shooter/index.html" class="title listing-title">Bayesian numerical estimation of fat-tailed distributions</a>
-</td>
-</tr>
-<tr data-index="2" data-categories="YW5hbHlzaXMlMkNSJTJDQUk=" data-listing-date-sort="1747231200000" data-listing-file-modified-sort="1775088009050" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1197" data-listing-title-sort="Can you trust what AI is telling you?" data-listing-filename-sort="index.qmd">
-<td>
-<span class="listing-date">May 15, 2025</span>
-</td>
-<td>
-<a href="./posts/2025-05-15-trust-in-ai/index.html" class="title listing-title">Can you trust what AI is telling you?</a>
-</td>
-</tr>
-</tbody>
-</table>
+<div id="listing-recent-posts" class="quarto-listing quarto-listing-container-grid">
+<div class="list grid quarto-listing-cols-3">
+<div class="g-col-1" data-index="0" data-categories="cHl0aG9uJTJDZGVlcGxlYXJuaW5n" data-listing-date-sort="1750168800000" data-listing-file-modified-sort="1775088009185" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="657">
+<a href="./posts/2025-06-18-yolo/index.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Real-time Computer Vision AI
+</h5>
+<div class="card-text listing-description">
+This post just serves as a basic notes write up of getting started with YOLO for object detection.
+</div>
+<div class="card-attribution card-text-small end">
+<div class="listing-date">
+Jun 18, 2025
+</div>
+</div>
+</div>
+</div>
+</a>
+</div>
+<div class="g-col-1" data-index="1" data-categories="YW5hbHlzaXMlMkNSJTJDYmF5ZXNpYW4=" data-listing-date-sort="1747749600000" data-listing-file-modified-sort="1775088009063" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="11" data-listing-word-count-sort="2158">
+<a href="./posts/2025-05-21-find-the-shooter/index.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Bayesian numerical estimation of fat-tailed distributions
+</h5>
+<div class="card-text listing-description">
+<em>A palace in the middle of a fictional city is protected by a large wall. During the night, in protest, a citizen randomly opens fire at the palace walls with a machine gun…</em>
+</div>
+<div class="card-attribution card-text-small end">
+<div class="listing-date">
+May 21, 2025
+</div>
+</div>
+</div>
+</div>
+</a>
+</div>
+<div class="g-col-1" data-index="2" data-categories="YW5hbHlzaXMlMkNSJTJDYmF5ZXNpYW4=" data-listing-date-sort="1741093200000" data-listing-file-modified-sort="1775088009045" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="13" data-listing-word-count-sort="2497">
+<a href="./posts/2025-03-05-star-ratings/index.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Choosing an Airbnb using mathematical analysis of review data
+</h5>
+<div class="card-text listing-description">
+Have you ever looked for a hotel, Airbnb, restaurant and checked out the reviews?
+</div>
+<div class="card-attribution card-text-small end">
+<div class="listing-date">
+Mar 5, 2025
+</div>
+</div>
+</div>
+</div>
+</a>
+</div>
+</div>
 <div class="listing-no-matching d-none">
 No matching items
 </div>
 </div>
 </section>
 <section id="consulting" class="level2">
-<h2 data-anchor-id="consulting"><a href="./consulting/index.html">Consulting</a></h2>
-<p>Through <a href="https://www.wavedatalabs.com.au/">Wave Data Labs</a> I take on a limited number of statistical and mathematical modelling projects. Case studies and client testimonials are on the <a href="./consulting/index.html">consulting page</a>.</p>
+<h2 data-anchor-id="consulting">Consulting</h2>
+<p>Through <a href="https://www.wavedatalabs.com.au/">Wave Data Labs</a> I take on a limited number of statistical and mathematical modelling projects.</p>
 
 
 
@@ -316,6 +357,33 @@ No matching items
 </section>
 
 </main> <!-- /main -->
+<script>
+// Fade tiles and list items in as they scroll into view.
+// Skipped entirely if the browser lacks IntersectionObserver or the user prefers reduced motion,
+// so content is never hidden without JS.
+(function () {
+  if (!("IntersectionObserver" in window) ||
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  var els = document.querySelectorAll(".tile, .timeline li, .pub-list li, .quarto-grid-item");
+  if (!els.length) return;
+
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-visible");
+        io.unobserve(entry.target);
+      }
+    });
+  }, { rootMargin: "0px 0px -40px 0px" });
+
+  els.forEach(function (el) {
+    el.classList.add("reveal");
+    io.observe(el);
+  });
+  document.documentElement.classList.add("reveal-ready");
+})();
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
   const toggleBodyColorMode = (bsSheetEl) => {
@@ -336,6 +404,150 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
+  const disableStylesheet = (stylesheets) => {
+    for (let i=0; i < stylesheets.length; i++) {
+      const stylesheet = stylesheets[i];
+      stylesheet.rel = 'prefetch';
+    }
+  }
+  const enableStylesheet = (stylesheets) => {
+    for (let i=0; i < stylesheets.length; i++) {
+      const stylesheet = stylesheets[i];
+      stylesheet.rel = 'stylesheet';
+    }
+  }
+  const manageTransitions = (selector, allowTransitions) => {
+    const els = window.document.querySelectorAll(selector);
+    for (let i=0; i < els.length; i++) {
+      const el = els[i];
+      if (allowTransitions) {
+        el.classList.remove('notransition');
+      } else {
+        el.classList.add('notransition');
+      }
+    }
+  }
+  const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+    const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+    const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+    let newTheme = '';
+    if(darkModeDefault) {
+      newTheme = isAlternate ? baseTheme : alternateTheme;
+    } else {
+      newTheme = isAlternate ? alternateTheme : baseTheme;
+    }
+    const changeGiscusTheme = () => {
+      // From: https://github.com/giscus/giscus/issues/336
+      const sendMessage = (message) => {
+        const iframe = document.querySelector('iframe.giscus-frame');
+        if (!iframe) return;
+        iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+      }
+      sendMessage({
+        setConfig: {
+          theme: newTheme
+        }
+      });
+    }
+    const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+    if (isGiscussLoaded) {
+      changeGiscusTheme();
+    }
+  }
+  const toggleColorMode = (alternate) => {
+    // Switch the stylesheets
+    const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+    manageTransitions('#quarto-margin-sidebar .nav-link', false);
+    if (alternate) {
+      enableStylesheet(alternateStylesheets);
+      for (const sheetNode of alternateStylesheets) {
+        if (sheetNode.id === "quarto-bootstrap") {
+          toggleBodyColorMode(sheetNode);
+        }
+      }
+    } else {
+      disableStylesheet(alternateStylesheets);
+      toggleBodyColorPrimary();
+    }
+    manageTransitions('#quarto-margin-sidebar .nav-link', true);
+    // Switch the toggles
+    const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+    for (let i=0; i < toggles.length; i++) {
+      const toggle = toggles[i];
+      if (toggle) {
+        if (alternate) {
+          toggle.classList.add("alternate");     
+        } else {
+          toggle.classList.remove("alternate");
+        }
+      }
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455)
+    if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+      manageTransitions("body", false);
+      window.scrollTo(0, 1);
+      setTimeout(() => {
+        window.scrollTo(0, 0);
+        manageTransitions("body", true);
+      }, 40);  
+    }
+  }
+  const isFileUrl = () => { 
+    return window.location.protocol === 'file:';
+  }
+  const hasAlternateSentinel = () => {  
+    let styleSentinel = getColorSchemeSentinel();
+    if (styleSentinel !== null) {
+      return styleSentinel === "alternate";
+    } else {
+      return false;
+    }
+  }
+  const setStyleSentinel = (alternate) => {
+    const value = alternate ? "alternate" : "default";
+    if (!isFileUrl()) {
+      window.localStorage.setItem("quarto-color-scheme", value);
+    } else {
+      localAlternateSentinel = value;
+    }
+  }
+  const getColorSchemeSentinel = () => {
+    if (!isFileUrl()) {
+      const storageValue = window.localStorage.getItem("quarto-color-scheme");
+      return storageValue != null ? storageValue : localAlternateSentinel;
+    } else {
+      return localAlternateSentinel;
+    }
+  }
+  const darkModeDefault = false;
+  let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+  // Dark / light mode switch
+  window.quartoToggleColorScheme = () => {
+    // Read the current dark / light value 
+    let toAlternate = !hasAlternateSentinel();
+    toggleColorMode(toAlternate);
+    setStyleSentinel(toAlternate);
+    toggleGiscusIfUsed(toAlternate, darkModeDefault);
+  };
+  // Ensure there is a toggle, if there isn't float one in the top right
+  if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+    const a = window.document.createElement('a');
+    a.classList.add('top-right');
+    a.classList.add('quarto-color-scheme-toggle');
+    a.href = "";
+    a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+    const i = window.document.createElement("i");
+    i.classList.add('bi');
+    a.appendChild(i);
+    window.document.body.appendChild(a);
+  }
+  // Switch to dark mode if need be
+  if (hasAlternateSentinel()) {
+    toggleColorMode(true);
+  } else {
+    toggleColorMode(false);
+  }
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     

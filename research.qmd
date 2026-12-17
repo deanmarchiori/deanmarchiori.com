@@ -5,27 +5,53 @@ description: "Publications, preprints and research software."
 
 A verified record of my publications is maintained on [ORCID](https://orcid.org/0000-0002-3430-7225).
 
-## Journal articles
+## Publications
 
 ::: {.pub-list}
 - Pires, R. et al. (2024). **weatherOz: An API client for Australian weather and climate data resources in R.** *Journal of Open Source Software*, 9(98), 6717. [doi:10.21105/joss.06717](https://doi.org/10.21105/joss.06717)
 - Wilson, R., Wickramasuriya, R. & Marchiori, D. (2023). **An empirical modelling and simulation framework for fire events initiated by vegetation and electricity network interactions.** *Fire*, 6(2), 61. [doi:10.3390/fire6020061](https://doi.org/10.3390/fire6020061)
-:::
-
-## Preprints
-
-::: {.pub-list}
-- Marchiori, D. (2022). **Meta-analysis of clinical phenotype and patient survival in neurodevelopmental disorder with microcephaly, arthrogryposis, and structural brain anomalies due to bi-allelic loss of function variants in SMPD4.** *medRxiv*. [doi:10.1101/2022.10.08.22280875](https://doi.org/10.1101/2022.10.08.22280875)
+- Marchiori, D. (2022). **Meta-analysis of clinical phenotype and patient survival in neurodevelopmental disorder with microcephaly, arthrogryposis, and structural brain anomalies due to bi-allelic loss of function variants in SMPD4.** *medRxiv*. [doi:10.1101/2022.10.08.22280875](https://doi.org/10.1101/2022.10.08.22280875) [Preprint]{.tag}
 :::
 
 ## Research software
 
-::: {.pub-list}
-- **[weatherOz](https://docs.ropensci.org/weatherOz/)** — R package (rOpenSci) providing programmatic access to Australian weather and climate data resources. Co-author.
-- **[r-model-template](https://github.com/deanmarchiori/r-model-template)** — A reference implementation of end-to-end statistical model deployment in R.
-- **[Data Science Workflows in R](https://datasciworkflows.netlify.app/)** — Teaching material on writing reproducible, production-quality R code.
-- **[analysis-flow](https://github.com/deanmarchiori/analysis-flow)** — Curated resources on data analysis workflows and reproducibility.
-- **[bluey-search](https://deanmarchiori.shinyapps.io/blueysearch/)** — A Shiny app for searching episodes of *Bluey* by plot description.
+::: {.tile-grid}
+
+::: {.tile}
+[R package · rOpenSci]{.tile-eyebrow}
+[weatherOz](https://docs.ropensci.org/weatherOz/){.tile-title .stretched-link}
+API client for Australian weather and climate data resources.
+[Co-author]{.tile-meta}
+:::
+
+::: {.tile}
+[Reference implementation]{.tile-eyebrow}
+[r-model-template](https://github.com/deanmarchiori/r-model-template){.tile-title .stretched-link}
+End-to-end statistical model deployment in R.
+[Author]{.tile-meta}
+:::
+
+::: {.tile}
+[Teaching material]{.tile-eyebrow}
+[Data Science Workflows in R](https://datasciworkflows.netlify.app/){.tile-title .stretched-link}
+Writing reproducible, production-quality R code.
+[Author]{.tile-meta}
+:::
+
+::: {.tile}
+[Resource list]{.tile-eyebrow}
+[analysis-flow](https://github.com/deanmarchiori/analysis-flow){.tile-title .stretched-link}
+Curated resources on analysis workflows and reproducibility.
+[Author]{.tile-meta}
+:::
+
+::: {.tile}
+[Shiny app]{.tile-eyebrow}
+[bluey-search](https://deanmarchiori.shinyapps.io/blueysearch/){.tile-title .stretched-link}
+Search episodes of *Bluey* by plot description.
+[Author]{.tile-meta}
+:::
+
 :::
 
 More code is available on [GitHub](https://github.com/deanmarchiori).

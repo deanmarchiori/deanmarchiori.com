@@ -4,7 +4,7 @@ subtitle: "Accredited Statistician"
 pagetitle: "Dean Marchiori"
 about:
   id: hero
-  template: trestles
+  template: jolla
   image: "img/profile.png"
   image-shape: round
   image-width: 14em
@@ -27,41 +27,90 @@ listing:
     - "posts/**/index.qmd"
     - "!posts/index.qmd"
   sort: "date desc"
-  type: table
+  type: grid
   max-items: 3
-  fields: [date, title]
-  filter-ui: false
-  sort-ui: false
+  grid-columns: 3
+  fields: [date, title, description]
 ---
 
 :::{#hero}
+short description
+:::
+
+## Bio  
+
 Dean Marchiori is an Accredited Statistician whose work spans computational statistics, applied mathematical modelling and statistical software. His research applies rigorous quantitative methods to problems in public health, clinical genomics, environmental risk and climate data.
 
 He graduated in Mathematics with the **University Medal** from Charles Sturt University, and holds a Master of Applied Statistics from Macquarie University, where he received the **Julian Leslie Prize in Statistics** and taught as a sessional academic in the School of Mathematical and Physical Sciences. He also holds a Master of Applied Finance.
 
-Dean is Lead Data Scientist for the South Eastern Sydney Local Health District (NSW Health), Co-Chair of the Section for Statistical Computing and Visualisation of the Statistical Society of Australia, and Director of [Wave Data Labs](https://www.wavedatalabs.com.au/). He holds the [Accredited Statistician (AStat)](https://statsoc.org.au/Professional-accreditation) qualification and was named one of the top 10 analytics professionals in Australia by the [Institute of Analytics Professionals of Australia](https://www.iapa.org.au/).
+Dean is Lead Data Scientist for the South Eastern Sydney Local Health District (NSW Health), Co-Chair of the Section for Statistical Computing and Visualisation of the Statistical Society of Australia, and Director of [Wave Data Labs](https://www.wavedatalabs.com.au/). He holds the [Accredited Statistician (AStat)](https://statsoc.org.au/Professional-accreditation) qualification and was named one of the top 10 analytics professionals in Australia by the [Institute of Analytics Professionals of Australia](https://www.iapa.org.au/).  
+
+::: {.tile-grid .honours}
+
+::: {.tile}
+[Mathematics]{.tile-eyebrow}
+[University Medal]{.tile-title}
+[Charles Sturt University]{.tile-meta}
+:::
+
+::: {.tile}
+[Statistics]{.tile-eyebrow}
+[Julian Leslie Prize]{.tile-title}
+[Macquarie University]{.tile-meta}
+:::
+
+::: {.tile}
+[Accreditation]{.tile-eyebrow}
+[Accredited Statistician (AStat)]{.tile-title}
+[Statistical Society of Australia]{.tile-meta}
+:::
+
+::: {.tile}
+[Recognition]{.tile-eyebrow}
+[Top 10 Analytics Professionals]{.tile-title}
+[IAPA, Australia]{.tile-meta}
+:::
+
 :::
 
 ## Research interests
 
-Computational statistics · Statistical modelling and simulation · Spatial and environmental risk modelling · Biostatistics and meta-analysis · Reproducible research software
+::: {.chips}
+[Computational statistics]{} [Statistical modelling and simulation]{} [Spatial and environmental risk]{} [Biostatistics and meta-analysis]{} [Reproducible research software]{}
+:::
 
 ## [Selected publications](research.qmd)
 
-::: {.pub-list}
-- Pires, R. et al. (2024). **weatherOz: An API client for Australian weather and climate data resources in R.** *Journal of Open Source Software*, 9(98), 6717. [doi:10.21105/joss.06717](https://doi.org/10.21105/joss.06717)
-- Wilson, R., Wickramasuriya, R. & Marchiori, D. (2023). **An empirical modelling and simulation framework for fire events initiated by vegetation and electricity network interactions.** *Fire*, 6(2), 61. [doi:10.3390/fire6020061](https://doi.org/10.3390/fire6020061)
-- Marchiori, D. (2022). **Meta-analysis of clinical phenotype and patient survival in neurodevelopmental disorder with microcephaly, arthrogryposis, and structural brain anomalies due to bi-allelic loss of function variants in SMPD4.** *medRxiv*. [doi:10.1101/2022.10.08.22280875](https://doi.org/10.1101/2022.10.08.22280875)
+::: {.tile-grid .wide}
+
+::: {.tile}
+[Journal of Open Source Software · 2024]{.tile-eyebrow}
+[weatherOz: An API client for Australian weather and climate data resources in R](https://doi.org/10.21105/joss.06717){.tile-title .stretched-link}
+[Pires, R. et al.]{.tile-meta}
+:::
+
+::: {.tile}
+[Fire · 2023]{.tile-eyebrow}
+[An empirical modelling and simulation framework for fire events initiated by vegetation and electricity network interactions](https://doi.org/10.3390/fire6020061){.tile-title .stretched-link}
+[Wilson, R., Wickramasuriya, R. & Marchiori, D.]{.tile-meta}
+:::
+
+::: {.tile}
+[medRxiv preprint · 2022]{.tile-eyebrow}
+[Meta-analysis of clinical phenotype and patient survival in SMPD4-related neurodevelopmental disorder](https://doi.org/10.1101/2022.10.08.22280875){.tile-title .stretched-link}
+[Marchiori, D.]{.tile-meta}
+:::
+
 :::
 
 [All publications and research software →](research.qmd)
 
 ## [Recent talks](talks.qmd)
 
-::: {.talk-list}
-- **2025** · Contributed talk, *Biometrics in the Bush Capital*, International Biometric Society (Australasian Region) conference, ANU. [[Slides](https://deanmarchiori.github.io/biometrics-2025-talk)]
-- **2025** · Workshop, *Introduction to Regression Analysis in R*, WOMBAT 2025, Monash University. [[Resources](https://deanmarchiori.github.io/regression_course/)]
-- **2024** · Invited workshop, *Turning R code into production quality software*, WOMBAT 2024, Monash University. [[Resources](https://datasciworkflows.netlify.app/)]
+::: {.timeline}
+- [Nov 2025]{.when} **Contributed talk** · *Biometrics in the Bush Capital*, International Biometric Society (Australasian Region) conference, ANU. [[Slides](https://deanmarchiori.github.io/biometrics-2025-talk)]
+- [Sep 2025]{.when} **Workshop** · *Introduction to Regression Analysis in R*, WOMBAT 2025, Monash University. [[Resources](https://deanmarchiori.github.io/regression_course/)]
+- [Oct 2024]{.when} **Invited workshop** · *Turning R code into production quality software*, WOMBAT 2024, Monash University. [[Resources](https://datasciworkflows.netlify.app/)]
 :::
 
 [All talks and workshops →](talks.qmd)
@@ -71,6 +120,6 @@ Computational statistics · Statistical modelling and simulation · Spatial and 
 ::: {#recent-posts}
 :::
 
-## [Consulting](consulting/index.qmd)
+## Consulting
 
-Through [Wave Data Labs](https://www.wavedatalabs.com.au/) I take on a limited number of statistical and mathematical modelling projects. Case studies and client testimonials are on the [consulting page](consulting/index.qmd).
+Through [Wave Data Labs](https://www.wavedatalabs.com.au/) I take on a limited number of statistical and mathematical modelling projects.

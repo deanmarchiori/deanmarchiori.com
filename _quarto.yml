@@ -33,11 +33,12 @@ website:
         href: talks.qmd
       - text: "Blog"
         href: posts/index.qmd
-      - text: "Consulting"
-        href: consulting/index.qmd
 
 format:
   html:
-    theme: [cosmo, theme.scss]
+    theme:
+      light: [cosmo, theme.scss]
+      dark: [cosmo, theme.scss, theme-dark.scss]
     page-layout: article
     toc: false
+    include-after-body: _includes/scroll-reveal.html
