@@ -1,6 +1,6 @@
 ---
 title: "Dean Marchiori"
-subtitle: "Accredited Statistician"
+subtitle: "Statistician | Data Scientist"
 pagetitle: "Dean Marchiori"
 about:
   id: hero
@@ -9,9 +9,6 @@ about:
   image-shape: round
   image-width: 14em
   links:
-    - icon: journal-text
-      text: ORCID
-      href: https://orcid.org/0000-0002-3430-7225
     - icon: github
       text: GitHub
       href: https://github.com/deanmarchiori
@@ -20,37 +17,45 @@ about:
       href: https://www.linkedin.com/in/deanmarchiori
     - icon: envelope
       text: Email
-      href: mailto:dean@wavedatalabs.com.au
+      href: mailto:dean@wavedatalabs.com.au  
+    - text: "{{< ai orcid >}} ORCID"
+      href: https://orcid.org/0000-0002-3430-7225
+    - text: "{{< ai google-scholar >}} Google Scholar"
+      href: https://scholar.google.com/citations?user=gv7vf_QAAAAJ
 listing:
   id: recent-posts
   contents:
-    - "posts/**/index.qmd"
-    - "!posts/index.qmd"
+    - "posts/2023-06-02-man-vs-ml/index.qmd"
+    - "posts/2023-09-17-geolocating/index.qmd"  
+    - "posts/2025-03-05-star-ratings/index.qmd"
   sort: "date desc"
   type: grid
   max-items: 3
   grid-columns: 3
-  fields: [image, date, title, description]
+  fields: [image, author, title, subtitle]
   image-height: 160px
 ---
 
 :::{#hero}
-short description
+
 :::
 
 ## Bio  
 
-Dean Marchiori is an Accredited Statistician whose work spans computational statistics, applied mathematical modelling and statistical software. His research applies rigorous quantitative methods to problems in public health, clinical genomics, environmental risk and climate data.
+Dean Marchiori is an applied statistician and mathematician specialising in time series forecasting, biostatistics and operations research. Dean is a university medalist in Mathematics and recipient of the Julian Leslie Prize in Statistics. He is Director and Principal Data Scientist at [Wave Data Labs](https://www.wavedatalabs.com.au/), Lead Data Scientist for the South Eastern Sydney Local Health District with NSW Health and Co-Chair of the Section for Statistical Computing and Visualisation with the Statistical Society of Australia. Dean obtained his Bachelor of Science in Mathematics from Charles Sturt University and Master of Applied Statistics from Macquarie University where he later served as a sessional teaching academic in the School of Mathematical and Physical Sciences. He also holds a Master's degree in Applied Finance specialising in financial market economics and trading. Dean holds the [Accredited Statistician (AStat)](https://statsoc.org.au/Professional-accreditation) qualification from the Statistical Society of Australia and was named one of the top 10 analytics professionals in Australia by the [Institute of Analytics Professionals of Australia (IAPA)](https://www.iapa.org.au/). Outside of work Dean is an active surf rescue lifesaver and has received Australia Day honours and an Order of Australia commendation for his work as a volunteer first responder with St John Ambulance NSW.   
 
-He graduated in Mathematics with the **University Medal** from Charles Sturt University, and holds a Master of Applied Statistics from Macquarie University, where he received the **Julian Leslie Prize in Statistics** and taught as a sessional academic in the School of Mathematical and Physical Sciences. He also holds a Master of Applied Finance.
+## Consulting
 
-Dean is Lead Data Scientist for the South Eastern Sydney Local Health District (NSW Health), Co-Chair of the Section for Statistical Computing and Visualisation of the Statistical Society of Australia, and Director of [Wave Data Labs](https://www.wavedatalabs.com.au/). He holds the [Accredited Statistician (AStat)](https://statsoc.org.au/Professional-accreditation) qualification and was named one of the top 10 analytics professionals in Australia by the [Institute of Analytics Professionals of Australia](https://www.iapa.org.au/).  
+I take on a limited number of statistical and mathematical modelling projects through my consulting practice [Wave Data Labs](https://www.wavedatalabs.com.au/).   
 
-## Research interests
+If you are interested in hiring me, get in touch at [dean@wavedatalabs.com.au](mailto:dean@wavedatalabs.com.au).  
 
-::: {.chips}
-[Computational statistics]{} [Statistical modelling and simulation]{} [Spatial and environmental risk]{} [Biostatistics and meta-analysis]{} [Reproducible research software]{}
+
+## [Writing](posts/index.qmd)
+
+::: {#recent-posts}
 :::
+
 
 ## [Selected publications](research.qmd)
 
@@ -65,18 +70,16 @@ Dean is Lead Data Scientist for the South Eastern Sydney Local Health District (
 ## [Recent talks](talks.qmd)
 
 ::: {.timeline}
-- [Nov 2025]{.when} **Contributed talk** · *Biometrics in the Bush Capital*, International Biometric Society (Australasian Region) conference, ANU. [[Slides](https://deanmarchiori.github.io/biometrics-2025-talk)]
-- [Sep 2025]{.when} **Workshop** · *Introduction to Regression Analysis in R*, WOMBAT 2025, Monash University. [[Resources](https://deanmarchiori.github.io/regression_course/)]
-- [Oct 2024]{.when} **Invited workshop** · *Turning R code into production quality software*, WOMBAT 2024, Monash University. [[Resources](https://datasciworkflows.netlify.app/)]
+- [Nov 2026]{.when} **Co-organiser** · [OceaniaR 2026 Dev Day and Hackathon](https://statsocaus.github.io/oceaniar-2026/), Monash University, Melbourne.
+- [Nov 2026]{.when} **Invited Workshop** · *Surviving Survival Analysis - A Hands-On Introduction with R*, [WOMBAT 2026](https://wombat.numbat.space/), Monash University, Melbourne. [[Resources](https://deanmarchiori.github.io/intro-survival-analysis/)]
+- [Nov 2025]{.when} **Contributed talk** · [Biometrics in the Bush Capital](https://biometricsociety.org.au/conference2025/), the biennial conference of the International Biometric Society (Australasian Region), ANU, Canberra. [[Slides](https://deanmarchiori.github.io/biometrics-2025-talk)]
 :::
 
 [All talks and workshops →](talks.qmd)
 
-## [Writing](posts/index.qmd)
 
-::: {#recent-posts}
+## Research interests
+
+::: {.chips}
+[R Programming]{} [Statistical modelling and simulation]{} [Geospatial Statistics]{} [Biostatistics]{} [Reproducible research software]{} [Queuing theory]{}  [Operations Research]{}
 :::
-
-## Consulting
-
-Through [Wave Data Labs](https://www.wavedatalabs.com.au/) I take on a limited number of statistical and mathematical modelling projects.

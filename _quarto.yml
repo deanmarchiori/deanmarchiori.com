@@ -11,6 +11,18 @@ website:
     image: "img/profile.png"
   page-footer:
     left: "© Dean Marchiori"
+  navbar:
+    search: false
+    pinned: false
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "Research"
+        href: research.qmd
+      - text: "Talks"
+        href: talks.qmd
+      - text: "Blog"
+        href: posts/index.qmd
     right:
       - icon: github
         href: https://github.com/deanmarchiori
@@ -21,18 +33,6 @@ website:
       - icon: envelope
         href: mailto:dean@wavedatalabs.com.au
         aria-label: Email
-  navbar:
-    search: false
-    pinned: false
-    right:
-      - text: "Home"
-        href: index.qmd
-      - text: "Research"
-        href: research.qmd
-      - text: "Talks"
-        href: talks.qmd
-      - text: "Blog"
-        href: posts/index.qmd
 
 format:
   html:

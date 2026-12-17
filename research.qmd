@@ -3,8 +3,6 @@ title: "Research"
 description: "Publications, preprints and research software."
 ---
 
-A verified record of my publications is maintained on [ORCID](https://orcid.org/0000-0002-3430-7225).
-
 ## Publications
 
 ::: {.pub-list}
@@ -12,7 +10,9 @@ A verified record of my publications is maintained on [ORCID](https://orcid.org/
 1. Wilson, R., Wickramasuriya, R. & **Marchiori, D.** (2023). An empirical modelling and simulation framework for fire events initiated by vegetation and electricity network interactions. *Fire*, 6(2), 61. [doi:10.3390/fire6020061](https://doi.org/10.3390/fire6020061) [Journal article]{.tag}
 1. **Marchiori, D.** (2022). Meta-analysis of clinical phenotype and patient survival in neurodevelopmental disorder with microcephaly, arthrogryposis, and structural brain anomalies due to bi-allelic loss of function variants in SMPD4. *medRxiv*. [doi:10.1101/2022.10.08.22280875](https://doi.org/10.1101/2022.10.08.22280875) [Preprint]{.tag}
 1. Wickramasuriya, R. & **Marchiori, D.** (2019). Automated detection of business-relevant outliers in e-commerce conversion rate. *arXiv*. [doi:10.48550/arXiv.1905.05938](https://doi.org/10.48550/arXiv.1905.05938) [Preprint]{.tag}
-:::
+:::  
+
+A verified record of my publications is maintained on [ORCID](https://orcid.org/0000-0002-3430-7225).
 
 ## Research software
 
@@ -26,17 +26,10 @@ API client for Australian weather and climate data resources.
 :::
 
 ::: {.tile}
-[Research code · Zenodo]{.tile-eyebrow}
+[Research Data Package · Zenodo]{.tile-eyebrow}
 [SMPD4](https://github.com/deanmarchiori/SMPD4){.tile-title .stretched-link}
 Analysis code for the SMPD4 clinical phenotype and survival meta-analysis.
 [Author · [Zenodo DOI](https://doi.org/10.5281/zenodo.7071092)]{.tile-meta}
-:::
-
-::: {.tile}
-[Reference implementation]{.tile-eyebrow}
-[r-model-template](https://github.com/deanmarchiori/r-model-template){.tile-title .stretched-link}
-End-to-end statistical model deployment in R.
-[Author]{.tile-meta}
 :::
 
 ::: {.tile}
@@ -47,17 +40,24 @@ Writing reproducible, production-quality R code.
 :::
 
 ::: {.tile}
-[Resource list]{.tile-eyebrow}
-[analysis-flow](https://github.com/deanmarchiori/analysis-flow){.tile-title .stretched-link}
-Curated resources on analysis workflows and reproducibility.
+[Teaching material]{.tile-eyebrow}
+[Surviving Survival Analysis](https://deanmarchiori.github.io/intro-survival-analysis/){.tile-title .stretched-link}
+A Hands-On Introduction with R  
 [Author]{.tile-meta}
 :::
 
 ::: {.tile}
-[Shiny app]{.tile-eyebrow}
-[bluey-search](https://deanmarchiori.shinyapps.io/blueysearch/){.tile-title .stretched-link}
-Search episodes of *Bluey* by plot description.
-[Author]{.tile-meta}
+[Teaching material]{.tile-eyebrow}
+[Introduction to Regression Analysis with R](https://deanmarchiori.github.io/regression_course/){.tile-title .stretched-link}
+Workshop Course Notes 
+[Co-author]{.tile-meta}
+:::  
+
+::: {.tile}
+[Teaching material]{.tile-eyebrow}
+[Introduction to Quantitative Analysis and Data Visualisation Using R](https://deanmarchiori.github.io/intro-quant-analysis/){.tile-title .stretched-link}
+Workshop Course Notes 
+[Co-author]{.tile-meta}
 :::
 
 :::
@@ -66,5 +66,6 @@ More code is available on [GitHub](https://github.com/deanmarchiori).
 
 ## Professional service
 
-- Co-Chair, Section for Statistical Computing and Visualisation, Statistical Society of Australia
-- Co-organiser, [OceaniaR Hackathon](https://statsocaus.github.io/oceaniaR-hack/) (2024) and [OceaniaR Dev Day](https://statsocaus.github.io/oceaniar-hack-2025/) (2025)
+- Co-Chair, Section for Statistical Computing and Visualisation,  (2022-Present)
+- Co-organiser, [OceaniaR Hackathon](https://statsocaus.github.io/oceaniar-2026/) (2024, 2025, 2026)  
+- Chair, Statistical Society of Australia, Data Science Accreditation Working Group (2025)  

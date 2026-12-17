@@ -42,6 +42,8 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="site_libs/bootstrap/bootstrap-a02e9c582819d8115b84c3bfc2771292.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
 <link href="site_libs/bootstrap/bootstrap-dark-67d91e05ead006a78716db64e1143461.min.css" rel="prefetch" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/quarto-contrib/academicons-1.9.4/all.css" rel="stylesheet">
+<link href="site_libs/quarto-contrib/academicons-1.9.4/size.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -79,7 +81,7 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-image','listing-date','listing-title','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-image','listing-author','listing-title','listing-subtitle',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       
       searchColumns: ["listing-title","listing-author","listing-date","listing-image","listing-description"],
     };
@@ -130,13 +132,13 @@ window.Quarto = {
 </script>
 
 <meta property="og:title" content="Dean Marchiori">
-<meta property="og:description" content="Accredited Statistician">
-<meta property="og:image" content="https://www.deanmarchiori.com/posts/2025-06-18-yolo/img/featured.png">
+<meta property="og:description" content="Statistician | Data Scientist">
+<meta property="og:image" content="https://www.deanmarchiori.com/posts/2025-03-05-star-ratings/featured.png">
 <meta property="og:site_name" content="Dean Marchiori">
-<meta property="og:image:height" content="478">
-<meta property="og:image:width" content="950">
+<meta property="og:image:height" content="1350">
+<meta property="og:image:width" content="1080">
 <meta name="twitter:title" content="Dean Marchiori">
-<meta name="twitter:description" content="Accredited Statistician">
+<meta name="twitter:description" content="Statistician | Data Scientist">
 <meta name="twitter:image" content="https://www.deanmarchiori.com/img/profile.png">
 <meta name="twitter:image-height" content="814">
 <meta name="twitter:image-width" content="848">
@@ -158,7 +160,7 @@ window.Quarto = {
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
-            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
     <a class="nav-link active" href="./index.html" aria-current="page"> 
 <span class="menu-text">Home</span></a>
@@ -174,6 +176,23 @@ window.Quarto = {
   <li class="nav-item">
     <a class="nav-link" href="./posts/index.html"> 
 <span class="menu-text">Blog</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/deanmarchiori"> <i class="bi bi-github" role="img" aria-label="GitHub">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/deanmarchiori"> <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="mailto:dean@wavedatalabs.com.au"> <i class="bi bi-envelope" role="img" aria-label="Email">
+</i> 
+<span class="menu-text"></span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -200,19 +219,14 @@ window.Quarto = {
  <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Dean Marchiori</h1>
-<p class="subtitle lead">Accredited Statistician</p>
+<p class="subtitle lead">Statistician | Data Scientist</p>
 </div>
 <div class="quarto-title-meta">
   </div>
 </header><div id="hero">
-<p>short description</p>
 </div> 
   <hr class="about-sep">
    <div class="about-links">
-  <a href="https://orcid.org/0000-0002-3430-7225" class="about-link" rel="" target="">
-    <i class="bi bi-journal-text"></i>
-     <span class="about-link-text">ORCID</span>
-  </a>
   <a href="https://github.com/deanmarchiori" class="about-link" rel="" target="">
     <i class="bi bi-github"></i>
      <span class="about-link-text">GitHub</span>
@@ -225,19 +239,98 @@ window.Quarto = {
     <i class="bi bi-envelope"></i>
      <span class="about-link-text">Email</span>
   </a>
+  <a href="https://orcid.org/0000-0002-3430-7225" class="about-link" rel="" target="">
+     <span class="about-link-text"><i class="ai  ai-orcid" aria-label="orcid"></i> ORCID</span>
+  </a>
+  <a href="https://scholar.google.com/citations?user=gv7vf_QAAAAJ" class="about-link" rel="" target="">
+     <span class="about-link-text"><i class="ai  ai-google-scholar" aria-label="google-scholar"></i> Google Scholar</span>
+  </a>
 </div>
 </div>
 
 <section id="bio" class="level2">
 <h2 data-anchor-id="bio">Bio</h2>
-<p>Dean Marchiori is an Accredited Statistician whose work spans computational statistics, applied mathematical modelling and statistical software. His research applies rigorous quantitative methods to problems in public health, clinical genomics, environmental risk and climate data.</p>
-<p>He graduated in Mathematics with the <strong>University Medal</strong> from Charles Sturt University, and holds a Master of Applied Statistics from Macquarie University, where he received the <strong>Julian Leslie Prize in Statistics</strong> and taught as a sessional academic in the School of Mathematical and Physical Sciences. He also holds a Master of Applied Finance.</p>
-<p>Dean is Lead Data Scientist for the South Eastern Sydney Local Health District (NSW Health), Co-Chair of the Section for Statistical Computing and Visualisation of the Statistical Society of Australia, and Director of <a href="https://www.wavedatalabs.com.au/">Wave Data Labs</a>. He holds the <a href="https://statsoc.org.au/Professional-accreditation">Accredited Statistician (AStat)</a> qualification and was named one of the top 10 analytics professionals in Australia by the <a href="https://www.iapa.org.au/">Institute of Analytics Professionals of Australia</a>.</p>
+<p>Dean Marchiori is an applied statistician and mathematician specialising in time series forecasting, biostatistics and operations research. Dean is a university medalist in Mathematics and recipient of the Julian Leslie Prize in Statistics. He is Director and Principal Data Scientist at <a href="https://www.wavedatalabs.com.au/">Wave Data Labs</a>, Lead Data Scientist for the South Eastern Sydney Local Health District with NSW Health and Co-Chair of the Section for Statistical Computing and Visualisation with the Statistical Society of Australia. Dean obtained his Bachelor of Science in Mathematics from Charles Sturt University and Master of Applied Statistics from Macquarie University where he later served as a sessional teaching academic in the School of Mathematical and Physical Sciences. He also holds a Master’s degree in Applied Finance specialising in financial market economics and trading. Dean holds the <a href="https://statsoc.org.au/Professional-accreditation">Accredited Statistician (AStat)</a> qualification from the Statistical Society of Australia and was named one of the top 10 analytics professionals in Australia by the <a href="https://www.iapa.org.au/">Institute of Analytics Professionals of Australia (IAPA)</a>. Outside of work Dean is an active surf rescue lifesaver and has received Australia Day honours and an Order of Australia commendation for his work as a volunteer first responder with St John Ambulance NSW.</p>
 </section>
-<section id="research-interests" class="level2">
-<h2 data-anchor-id="research-interests">Research interests</h2>
-<div class="chips">
-<p><span>Computational statistics</span> <span>Statistical modelling and simulation</span> <span>Spatial and environmental risk</span> <span>Biostatistics and meta-analysis</span> <span>Reproducible research software</span></p>
+<section id="consulting" class="level2">
+<h2 data-anchor-id="consulting">Consulting</h2>
+<p>I take on a limited number of statistical and mathematical modelling projects through my consulting practice <a href="https://www.wavedatalabs.com.au/">Wave Data Labs</a>.</p>
+<p>If you are interested in hiring me, get in touch at <a href="mailto:dean@wavedatalabs.com.au">dean@wavedatalabs.com.au</a>.</p>
+</section>
+<section id="writing" class="level2">
+<h2 data-anchor-id="writing"><a href="./posts/index.html">Writing</a></h2>
+<div id="listing-recent-posts" class="quarto-listing quarto-listing-container-grid">
+<div class="list grid quarto-listing-cols-3">
+<div class="g-col-1" data-index="0" data-categories="YW5hbHlzaXMlMkNSJTJDYmF5ZXNpYW4=" data-listing-date-sort="1741093200000" data-listing-file-modified-sort="1775088009045" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="13" data-listing-word-count-sort="2497">
+<a href="./posts/2025-03-05-star-ratings/index.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="./posts/2025-03-05-star-ratings/featured.png" class="thumbnail-image card-img" style="height: 160px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Choosing an Airbnb using mathematical analysis of review data
+</h5>
+<div class="card-subtitle listing-subtitle">
+★★★★★
+</div>
+<div class="card-attribution card-text-small start">
+<div class="listing-author">
+Dean Marchiori
+</div>
+</div>
+</div>
+</div>
+</a>
+</div>
+<div class="g-col-1" data-index="1" data-categories="UiUyQ09TTQ==" data-listing-date-sort="1694872800000" data-listing-file-modified-sort="1725428481823" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="747">
+<a href="./posts/2023-09-17-geolocating/index.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="./posts/2023-09-17-geolocating/featured.png" class="thumbnail-image card-img" style="height: 160px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Geolocating Sydney’s weirdest property
+</h5>
+<div class="card-subtitle listing-subtitle">
+Using Open Street Map and R to geolocate an image
+</div>
+<div class="card-attribution card-text-small start">
+<div class="listing-author">
+Dean Marchiori
+</div>
+</div>
+</div>
+</div>
+</a>
+</div>
+<div class="g-col-1" data-index="2" data-categories="UiUyQ2F6dXJlJTJDdGltZSUyMHNlcmllcw==" data-listing-date-sort="1685628000000" data-listing-file-modified-sort="1741757637726" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="10" data-listing-word-count-sort="1907">
+<a href="./posts/2023-06-02-man-vs-ml/index.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="./posts/2023-06-02-man-vs-ml/featured.png" class="thumbnail-image card-img" style="height: 160px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Man vs Machine Learning
+</h5>
+<div class="card-subtitle listing-subtitle">
+I went head-to-head with Microsoft’s AutoML platform in a predictive modelling challenge.
+</div>
+<div class="card-attribution card-text-small start">
+<div class="listing-author">
+Dean Marchiori
+</div>
+</div>
+</div>
+</div>
+</a>
+</div>
+</div>
+<div class="listing-no-matching d-none">
+No matching items
+</div>
 </div>
 </section>
 <section id="selected-publications" class="level2">
@@ -255,92 +348,18 @@ window.Quarto = {
 <h2 data-anchor-id="recent-talks"><a href="./talks.html">Recent talks</a></h2>
 <div class="timeline">
 <ul>
-<li><span class="when">Nov 2025</span> <strong>Contributed talk</strong> · <em>Biometrics in the Bush Capital</em>, International Biometric Society (Australasian Region) conference, ANU. [<a href="https://deanmarchiori.github.io/biometrics-2025-talk">Slides</a>]</li>
-<li><span class="when">Sep 2025</span> <strong>Workshop</strong> · <em>Introduction to Regression Analysis in R</em>, WOMBAT 2025, Monash University. [<a href="https://deanmarchiori.github.io/regression_course/">Resources</a>]</li>
-<li><span class="when">Oct 2024</span> <strong>Invited workshop</strong> · <em>Turning R code into production quality software</em>, WOMBAT 2024, Monash University. [<a href="https://datasciworkflows.netlify.app/">Resources</a>]</li>
+<li><span class="when">Nov 2026</span> <strong>Co-organiser</strong> · <a href="https://statsocaus.github.io/oceaniar-2026/">OceaniaR 2026 Dev Day and Hackathon</a>, Monash University, Melbourne.</li>
+<li><span class="when">Nov 2026</span> <strong>Invited Workshop</strong> · <em>Surviving Survival Analysis - A Hands-On Introduction with R</em>, <a href="https://wombat.numbat.space/">WOMBAT 2026</a>, Monash University, Melbourne. [<a href="https://deanmarchiori.github.io/intro-survival-analysis/">Resources</a>]</li>
+<li><span class="when">Nov 2025</span> <strong>Contributed talk</strong> · <a href="https://biometricsociety.org.au/conference2025/">Biometrics in the Bush Capital</a>, the biennial conference of the International Biometric Society (Australasian Region), ANU, Canberra. [<a href="https://deanmarchiori.github.io/biometrics-2025-talk">Slides</a>]</li>
 </ul>
 </div>
 <p><a href="./talks.html">All talks and workshops →</a></p>
 </section>
-<section id="writing" class="level2">
-<h2 data-anchor-id="writing"><a href="./posts/index.html">Writing</a></h2>
-<div id="listing-recent-posts" class="quarto-listing quarto-listing-container-grid">
-<div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-categories="cHl0aG9uJTJDZGVlcGxlYXJuaW5n" data-listing-date-sort="1750168800000" data-listing-file-modified-sort="1775088009185" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="657">
-<a href="./posts/2025-06-18-yolo/index.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./posts/2025-06-18-yolo/img/featured.png" class="thumbnail-image card-img" style="height: 160px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Real-time Computer Vision AI
-</h5>
-<div class="card-text listing-description">
-This post just serves as a basic notes write up of getting started with YOLO for object detection.
+<section id="research-interests" class="level2">
+<h2 data-anchor-id="research-interests">Research interests</h2>
+<div class="chips">
+<p><span>R Programming</span> <span>Statistical modelling and simulation</span> <span>Geospatial Statistics</span> <span>Biostatistics</span> <span>Reproducible research software</span> <span>Queuing theory</span> <span>Operations Research</span></p>
 </div>
-<div class="card-attribution card-text-small end">
-<div class="listing-date">
-Jun 18, 2025
-</div>
-</div>
-</div>
-</div>
-</a>
-</div>
-<div class="g-col-1" data-index="1" data-categories="YW5hbHlzaXMlMkNSJTJDYmF5ZXNpYW4=" data-listing-date-sort="1747749600000" data-listing-file-modified-sort="1775088009063" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="11" data-listing-word-count-sort="2158">
-<a href="./posts/2025-05-21-find-the-shooter/index.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./posts/2025-05-21-find-the-shooter/img/featured.png" class="thumbnail-image card-img" style="height: 160px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Bayesian numerical estimation of fat-tailed distributions
-</h5>
-<div class="card-text listing-description">
-<em>A palace in the middle of a fictional city is protected by a large wall. During the night, in protest, a citizen randomly opens fire at the palace walls with a machine gun…</em>
-</div>
-<div class="card-attribution card-text-small end">
-<div class="listing-date">
-May 21, 2025
-</div>
-</div>
-</div>
-</div>
-</a>
-</div>
-<div class="g-col-1" data-index="2" data-categories="YW5hbHlzaXMlMkNSJTJDYmF5ZXNpYW4=" data-listing-date-sort="1741093200000" data-listing-file-modified-sort="1775088009045" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="13" data-listing-word-count-sort="2497">
-<a href="./posts/2025-03-05-star-ratings/index.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./posts/2025-03-05-star-ratings/featured.png" class="thumbnail-image card-img" style="height: 160px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Choosing an Airbnb using mathematical analysis of review data
-</h5>
-<div class="card-text listing-description">
-Have you ever looked for a hotel, Airbnb, restaurant and checked out the reviews?
-</div>
-<div class="card-attribution card-text-small end">
-<div class="listing-date">
-Mar 5, 2025
-</div>
-</div>
-</div>
-</div>
-</a>
-</div>
-</div>
-<div class="listing-no-matching d-none">
-No matching items
-</div>
-</div>
-</section>
-<section id="consulting" class="level2">
-<h2 data-anchor-id="consulting">Consulting</h2>
-<p>Through <a href="https://www.wavedatalabs.com.au/">Wave Data Labs</a> I take on a limited number of statistical and mathematical modelling projects.</p>
 
 
 
@@ -939,26 +958,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
       &nbsp;
     </div>
     <div class="nav-footer-right">
-      <ul class="footer-items list-unstyled">
-    <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/deanmarchiori">
-      <i class="bi bi-github" role="img" aria-label="GitHub">
-</i> 
-    </a>
-  </li>  
-    <li class="nav-item compact">
-    <a class="nav-link" href="https://www.linkedin.com/in/deanmarchiori">
-      <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
-</i> 
-    </a>
-  </li>  
-    <li class="nav-item compact">
-    <a class="nav-link" href="mailto:dean@wavedatalabs.com.au">
-      <i class="bi bi-envelope" role="img" aria-label="Email">
-</i> 
-    </a>
-  </li>  
-</ul>
+      &nbsp;
     </div>
   </div>
 </footer>
